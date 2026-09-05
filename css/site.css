@@ -1,0 +1,1321 @@
+﻿/*====================================================
+    LEGALX24 PREMIUM SAAS THEME
+    PART 1
+    Root + Reset + Body + Top Bar + Navbar
+====================================================*/
+
+/*==============================
+    ROOT VARIABLES
+==============================*/
+
+:root {
+    --primary: #0F172A;
+    --primary-light: #1E3A8A;
+    --secondary: #C9A227;
+    --accent: #2563EB;
+    --dark: #020617;
+    --light: #F8FAFC;
+    --white: #ffffff;
+    --text: #334155;
+    --text-light: #64748B;
+    --border: #E2E8F0;
+    --shadow-sm: 0 6px 18px rgba(15,23,42,.06);
+    --shadow-md: 0 15px 40px rgba(15,23,42,.08);
+    --shadow-lg: 0 30px 70px rgba(15,23,42,.12);
+    --radius-sm: 10px;
+    --radius-md: 16px;
+    --radius-lg: 24px;
+    --transition: all .35s ease;
+}
+
+
+/*==============================
+    RESET
+==============================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins',sans-serif;
+    background: var(--light);
+    color: var(--text);
+    overflow-x: hidden;
+    line-height: 1.7;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+img {
+    max-width: 200px;
+    height: auto;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    position: relative;
+}
+
+
+/*==============================
+    TOP BAR
+==============================*/
+
+.top-bar {
+    background: linear-gradient(90deg, #081221, #10294f, #0F172A);
+    color: #ffffff;
+    padding: 11px 0;
+    font-size: 14px;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+    position: relative;
+    overflow: hidden;
+}
+
+    .top-bar::before {
+        content: "";
+        position: absolute;
+        width: 280px;
+        height: 280px;
+        background: rgba(255,255,255,.04);
+        border-radius: 50%;
+        right: -120px;
+        top: -180px;
+    }
+
+    .top-bar::after {
+        content: "";
+        position: absolute;
+        width: 220px;
+        height: 220px;
+        background: rgba(201,162,39,.08);
+        border-radius: 50%;
+        left: -80px;
+        bottom: -150px;
+    }
+
+    .top-bar .container {
+        position: relative;
+        z-index: 2;
+    }
+
+    .top-bar i {
+        color: var(--secondary);
+        margin-right: 6px;
+    }
+
+    .top-bar a {
+        color: rgba(255,255,255,.90);
+    }
+
+        .top-bar a:hover {
+            color: var(--secondary);
+        }
+
+
+/*==============================
+    NAVBAR
+==============================*/
+
+.legal-navbar {
+    background: rgba(255,255,255,.94);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    min-height: 90px;
+    border-bottom: 1px solid rgba(226,232,240,.8);
+    box-shadow: var(--shadow-sm);
+    transition: var(--transition);
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+    .legal-navbar:hover {
+        box-shadow: var(--shadow-md);
+    }
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+    .navbar-brand img {
+        max-height: 70px;
+        width: auto;
+        transition: var(--transition);
+    }
+
+        .navbar-brand img:hover {
+            transform: scale(1.04);
+        }
+
+
+/*==============================
+    NAVIGATION
+==============================*/
+
+.navbar-nav {
+    align-items: center;
+    gap: 8px;
+}
+
+    .navbar-nav li {
+        list-style: none;
+        position: relative;
+    }
+
+        .navbar-nav li a {
+            color: var(--primary);
+            font-size: 15px;
+            font-weight: 600;
+            padding: 14px 18px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            transition: var(--transition);
+        }
+
+            .navbar-nav li a::before {
+                content: "";
+                position: absolute;
+                left: 50%;
+                bottom: 0;
+                transform: translateX(-50%);
+                width: 0;
+                height: 3px;
+                background: linear-gradient(90deg, var(--accent), var(--secondary));
+                border-radius: 30px;
+                transition: .35s;
+            }
+
+            .navbar-nav li a:hover {
+                color: var(--accent);
+                background: rgba(37,99,235,.05);
+            }
+
+                .navbar-nav li a:hover::before {
+                    width: 70%;
+                }
+
+        .navbar-nav li.active a {
+            color: var(--accent);
+            background: rgba(37,99,235,.08);
+        }
+
+            .navbar-nav li.active a::before {
+                width: 70%;
+            }
+
+
+    /*==============================
+    DROPDOWN
+==============================*/
+
+    .navbar-nav .dropdown-menu {
+        border: none;
+        border-radius: 18px;
+        margin-top: 18px;
+        padding: 15px;
+        background: #ffffff;
+        box-shadow: var(--shadow-lg);
+        animation: fadeDropdown .35s ease;
+    }
+
+    .navbar-nav .dropdown-item {
+        border-radius: 10px;
+        padding: 12px 18px;
+        color: var(--text);
+        font-weight: 500;
+    }
+
+        .navbar-nav .dropdown-item:hover {
+            background: rgba(37,99,235,.06);
+            color: var(--accent);
+            padding-left: 22px;
+        }
+
+@keyframes fadeDropdown {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/*==============================
+    STICKY EFFECT
+==============================*/
+
+.legal-navbar.scrolled {
+    min-height: 78px;
+    box-shadow: 0 18px 45px rgba(15,23,42,.12);
+    background: rgba(255,255,255,.96);
+}
+
+
+/*====================================================
+    LEGALX24 PREMIUM SAAS THEME
+    PART 2
+    Buttons + Footer + Social + Floating Buttons
+====================================================*/
+
+
+/*==============================
+    PRIMARY BUTTONS
+==============================*/
+
+.btn-consultation {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg,#2563EB,#1D4ED8);
+    color: #fff;
+    font-weight: 600;
+    padding: 14px 30px;
+    border-radius: 14px;
+    border: none;
+    box-shadow: 0 12px 30px rgba(37,99,235,.25);
+    transition: all .35s ease;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+    .btn-consultation::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(135deg,#1D4ED8,#0F172A);
+        opacity: 0;
+        transition: .35s;
+        z-index: -1;
+    }
+
+    .btn-consultation:hover {
+        color: #fff;
+        transform: translateY(-4px);
+        box-shadow: 0 18px 40px rgba(37,99,235,.35);
+    }
+
+        .btn-consultation:hover::before {
+            opacity: 1;
+        }
+
+
+
+/*==============================
+    GOLD BUTTON
+==============================*/
+
+.btn-gold {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: linear-gradient(135deg,#E8C547,#C9A227);
+    color: var(--primary);
+    font-weight: 700;
+    padding: 15px 32px;
+    border-radius: 14px;
+    border: none;
+    box-shadow: 0 12px 28px rgba(201,162,39,.28);
+    transition: .35s;
+    position: relative;
+    overflow: hidden;
+}
+
+    .btn-gold:hover {
+        color: #fff;
+        transform: translateY(-4px);
+        background: linear-gradient(135deg,#C9A227,#8B6B12);
+        box-shadow: 0 18px 42px rgba(201,162,39,.35);
+    }
+
+
+
+/*==============================
+    FOOTER
+==============================*/
+
+.footer-legal {
+    position: relative;
+    background: linear-gradient(180deg,#081221,#0F172A);
+    color: #CBD5E1;
+    padding: 90px 0 35px;
+    overflow: hidden;
+}
+
+    .footer-legal::before {
+        content: "";
+        position: absolute;
+        width: 420px;
+        height: 420px;
+        border-radius: 50%;
+        background: rgba(37,99,235,.08);
+        top: -180px;
+        right: -150px;
+    }
+
+    .footer-legal::after {
+        content: "";
+        position: absolute;
+        width: 320px;
+        height: 320px;
+        border-radius: 50%;
+        background: rgba(201,162,39,.06);
+        bottom: -180px;
+        left: -120px;
+    }
+
+    .footer-legal .container {
+        position: relative;
+        z-index: 2;
+    }
+
+    .footer-legal h3,
+    .footer-legal h5 {
+        color: #ffffff;
+        font-size: 24px;
+        font-weight: 700;
+        margin-bottom: 24px;
+        position: relative;
+        padding-bottom: 12px;
+    }
+
+        .footer-legal h3::after,
+        .footer-legal h5::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 55px;
+            height: 3px;
+            border-radius: 50px;
+            background: linear-gradient(90deg,#2563EB,#C9A227);
+        }
+
+    .footer-legal p {
+        color: #94A3B8;
+        line-height: 1.9;
+        margin-bottom: 18px;
+    }
+
+    .footer-legal hr {
+        border: none;
+        border-top: 1px solid rgba(255,255,255,.08);
+        margin: 45px 0 25px;
+    }
+
+
+
+/*==============================
+    FOOTER LINKS
+==============================*/
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+    .footer-links li {
+        margin-bottom: 14px;
+    }
+
+        .footer-links li a {
+            color: #CBD5E1;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: .35s;
+            font-weight: 500;
+        }
+
+            .footer-links li a::before {
+                content: "›";
+                color: var(--secondary);
+                font-size: 18px;
+                transition: .35s;
+            }
+
+            .footer-links li a:hover {
+                color: #fff;
+                padding-left: 8px;
+            }
+
+                .footer-links li a:hover::before {
+                    color: var(--accent);
+                }
+
+
+
+/*==============================
+    FOOTER ICONS
+==============================*/
+
+.footer-legal i {
+    color: var(--secondary);
+    margin-right: 8px;
+    transition: .35s;
+}
+
+    .footer-legal i:hover {
+        color: var(--accent);
+    }
+
+
+
+/*==============================
+    SOCIAL ICONS
+==============================*/
+
+.social-icons {
+    display: flex;
+    gap: 14px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+    .social-icons a {
+        width: 46px;
+        height: 46px;
+        border-radius: 14px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: #fff;
+        background: rgba(255,255,255,.08);
+        backdrop-filter: blur(10px);
+        transition: .35s;
+        box-shadow: 0 8px 18px rgba(0,0,0,.15);
+    }
+
+        .social-icons a:hover {
+            background: linear-gradient(135deg,#2563EB,#1D4ED8);
+            transform: translateY(-6px) rotate(-6deg);
+            color: #fff;
+            box-shadow: 0 18px 35px rgba(37,99,235,.35);
+        }
+
+
+
+/*==============================
+    CALL BUTTON
+==============================*/
+
+.call-btn {
+    position: fixed;
+    right: 22px;
+    bottom: 95px;
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    background: linear-gradient(135deg,#2563EB,#1D4ED8);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 28px;
+    text-decoration: none;
+    z-index: 9999;
+    box-shadow: 0 18px 40px rgba(37,99,235,.35);
+    transition: .35s;
+    animation: floatingCall 2.5s ease-in-out infinite;
+}
+
+    .call-btn:hover {
+        color: #fff;
+        transform: translateY(-8px) scale(1.08);
+    }
+
+@keyframes floatingCall {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+
+
+/*==============================
+    WHATSAPP BUTTON
+==============================*/
+
+.whatsapp-btn {
+    position: fixed;
+    right: 22px;
+    bottom: 20px;
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    background: linear-gradient(135deg,#25D366,#16A34A);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    text-decoration: none;
+    z-index: 9999;
+    box-shadow: 0 18px 40px rgba(37,211,102,.30);
+    transition: .35s;
+    animation: floatingWhatsapp 2.5s ease-in-out infinite;
+}
+
+    .whatsapp-btn:hover {
+        color: #fff;
+        transform: translateY(-8px) scale(1.08);
+    }
+
+@keyframes floatingWhatsapp {
+
+    0% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+
+    100% {
+        transform: translateY(0);
+    }
+}
+
+/*====================================================
+    LEGALX24 PREMIUM SAAS THEME
+    PART 3
+    Common Sections + Cards + Mega Menu
+====================================================*/
+
+
+/*=====================================
+    COMMON SECTION
+=====================================*/
+
+.section-padding {
+    padding: 100px 0;
+    position: relative;
+}
+
+    .section-padding:nth-child(even) {
+        background: #ffffff;
+    }
+
+    .section-padding:nth-child(odd) {
+        background: #F8FAFC;
+    }
+
+
+/*=====================================
+    SECTION TITLE
+=====================================*/
+
+.section-title {
+    font-size: 46px;
+    font-weight: 800;
+    color: var(--primary);
+    line-height: 1.25;
+    margin-bottom: 18px;
+    letter-spacing: -.5px;
+    position: relative;
+}
+
+    .section-title::after {
+        content: "";
+        display: block;
+        width: 75px;
+        height: 4px;
+        margin-top: 18px;
+        border-radius: 50px;
+        background: linear-gradient(90deg, var(--accent), var(--secondary));
+    }
+
+
+/*=====================================
+    SECTION SUBTITLE
+=====================================*/
+
+.section-subtitle {
+    max-width: 760px;
+    color: var(--text-light);
+    font-size: 17px;
+    line-height: 1.9;
+    margin: 0 auto;
+    margin-top: 18px;
+}
+
+
+/*=====================================
+    LEGAL CARD
+=====================================*/
+
+.card-legal {
+    position: relative;
+    background: rgba(255,255,255,.92);
+    backdrop-filter: blur(18px);
+    border: 1px solid rgba(226,232,240,.9);
+    border-radius: 22px;
+    padding: 38px;
+    overflow: hidden;
+    height: 100%;
+    transition: all .35s ease;
+    box-shadow: var(--shadow-sm);
+}
+
+    .card-legal::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 5px;
+        background: linear-gradient(90deg, var(--accent), var(--secondary));
+        transform: scaleX(0);
+        transform-origin: left;
+        transition: .35s;
+    }
+
+    .card-legal:hover {
+        transform: translateY(-10px);
+        box-shadow: var(--shadow-lg);
+        border-color: rgba(37,99,235,.20);
+    }
+
+        .card-legal:hover::before {
+            transform: scaleX(1);
+        }
+
+    .card-legal i {
+        width: 78px;
+        height: 78px;
+        border-radius: 20px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(135deg, rgba(37,99,235,.10), rgba(201,162,39,.12));
+        color: var(--accent);
+        font-size: 34px;
+        margin-bottom: 28px;
+        transition: .35s;
+    }
+
+    .card-legal:hover i {
+        background: linear-gradient(135deg, var(--accent), var(--primary));
+        color: #fff;
+        transform: rotate(-8deg);
+    }
+
+    .card-legal h3,
+    .card-legal h4 {
+        color: var(--primary);
+        font-weight: 700;
+        margin-bottom: 18px;
+    }
+
+    .card-legal p {
+        color: var(--text-light);
+        line-height: 1.9;
+        margin-bottom: 0;
+    }
+
+
+/*=====================================
+    MEGA MENU
+=====================================*/
+
+.navbar-nav .group {
+    position: relative;
+}
+
+.mega-dropdown {
+    position: absolute;
+    top: 110%;
+    left: 50%;
+    transform: translateX(-50%) translateY(15px);
+    width: 1080px;
+    max-width: calc(100vw - 40px);
+    background: rgba(255,255,255,.98);
+    backdrop-filter: blur(24px);
+    border: 1px solid rgba(226,232,240,.90);
+    border-radius: 24px;
+    padding: 35px;
+    box-shadow: 0 35px 90px rgba(15,23,42,.18);
+    visibility: hidden;
+    opacity: 0;
+    transition: all .35s ease;
+    z-index: 9999;
+}
+
+.group:hover .mega-dropdown {
+    visibility: visible;
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+
+/*=====================================
+    MEGA GRID
+=====================================*/
+
+.mega-dropdown-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+}
+
+
+    /*=====================================
+    MENU COLUMN
+=====================================*/
+
+    .mega-dropdown-grid > div {
+        background: #fff;
+        border: 1px solid #EDF2F7;
+        border-radius: 18px;
+        padding: 22px;
+        transition: .35s;
+    }
+
+        .mega-dropdown-grid > div:hover {
+            border-color: rgba(37,99,235,.25);
+            box-shadow: var(--shadow-sm);
+            transform: translateY(-4px);
+        }
+
+
+    /*=====================================
+    COLUMN TITLE
+=====================================*/
+
+    .mega-dropdown-grid h5 {
+        font-size: 18px;
+        font-weight: 700;
+        color: var(--primary);
+        margin-bottom: 20px;
+        position: relative;
+        padding-bottom: 10px;
+    }
+
+        .mega-dropdown-grid h5::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 45px;
+            height: 3px;
+            border-radius: 30px;
+            background: linear-gradient(90deg, var(--accent), var(--secondary));
+        }
+
+
+/*=====================================
+    MEGA MENU LINKS
+=====================================*/
+
+.mega-dropdown a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    color: var(--text);
+    font-size: 15px;
+    font-weight: 500;
+    transition: .30s;
+}
+
+    .mega-dropdown a::before {
+        content: "";
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: var(--secondary);
+        transition: .30s;
+    }
+
+    .mega-dropdown a:hover {
+        background: rgba(37,99,235,.06);
+        color: var(--accent);
+        padding-left: 22px;
+    }
+
+        .mega-dropdown a:hover::before {
+            background: var(--accent);
+            transform: scale(1.3);
+        }
+
+
+/*=====================================
+    SCROLLBAR
+=====================================*/
+
+.location-scroll {
+    max-height: 160px;
+    overflow-y: auto;
+    padding-right: 6px;
+}
+
+    .location-scroll::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    .location-scroll::-webkit-scrollbar-track {
+        background: #EEF2F7;
+        border-radius: 30px;
+    }
+
+    .location-scroll::-webkit-scrollbar-thumb {
+        background: linear-gradient(var(--accent), var(--secondary));
+        border-radius: 30px;
+    }
+
+
+    /*=====================================
+    LINKS INSIDE LOCATION
+=====================================*/
+
+    .location-scroll a {
+        display: inline-flex;
+        align-items: center;
+        margin: 6px;
+        padding: 8px 14px;
+        border-radius: 30px;
+        background: #F8FAFC;
+        color: var(--text);
+        transition: .30s;
+    }
+
+        .location-scroll a:hover {
+            background: var(--accent);
+            color: #fff;
+        }
+
+
+/*=====================================
+    FOOTER LINKS LIST
+=====================================*/
+
+.footer-links-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+    .footer-links-list li {
+        margin-bottom: 12px;
+    }
+
+    .footer-links-list a {
+        color: var(--text-light);
+        transition: .30s;
+    }
+
+        .footer-links-list a:hover {
+            color: var(--accent);
+            padding-left: 6px;
+        }
+
+
+
+/*====================================================
+    LEGALX24 PREMIUM SAAS THEME
+    PART 4
+    Footer Tabs + Responsive + Utilities + Final
+====================================================*/
+
+
+/*=========================================
+    FOOTER WIDGET
+=========================================*/
+
+.footer-widget {
+    background: rgba(255,255,255,.97);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(226,232,240,.9);
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 25px 60px rgba(15,23,42,.08);
+    transition: all .35s ease;
+}
+
+    .footer-widget:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 35px 70px rgba(15,23,42,.12);
+    }
+
+
+/*=========================================
+    FOOTER TABS
+=========================================*/
+
+.footer-tabs {
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg,#F8FAFC,#EEF4FF);
+    border-bottom: 1px solid #E2E8F0;
+}
+
+    .footer-tabs button {
+        flex: 1;
+        border: none;
+        background: transparent;
+        padding: 18px 15px;
+        color: var(--text);
+        font-weight: 600;
+        font-size: 15px;
+        cursor: pointer;
+        transition: all .35s ease;
+        position: relative;
+        outline: none;
+    }
+
+        .footer-tabs button::after {
+            content: "";
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            width: 0;
+            height: 3px;
+            transform: translateX(-50%);
+            background: linear-gradient(90deg, var(--accent), var(--secondary));
+            transition: .35s;
+        }
+
+        .footer-tabs button:hover {
+            color: var(--accent);
+            background: rgba(37,99,235,.05);
+        }
+
+            .footer-tabs button:hover::after {
+                width: 65%;
+            }
+
+        .footer-tabs button.active {
+            color: var(--accent);
+            background: #ffffff;
+        }
+
+            .footer-tabs button.active::after {
+                width: 70%;
+            }
+
+        .footer-tabs button:focus {
+            outline: none;
+            box-shadow: none;
+        }
+
+
+/*=========================================
+    FOOTER CONTENT
+=========================================*/
+
+.footer-content {
+    min-height: 220px;
+    padding: 28px;
+}
+
+
+/*=========================================
+    FOOTER PANE
+=========================================*/
+
+.footer-pane {
+    display: none;
+    animation: fadeFooter .35s ease;
+}
+
+    .footer-pane.active {
+        display: block;
+    }
+
+@keyframes fadeFooter {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/*=========================================
+    LOCATION LINKS
+=========================================*/
+
+.location-scroll {
+    max-height: 160px;
+    overflow-y: auto;
+    padding-right: 6px;
+}
+
+    .location-scroll a {
+        display: inline-block;
+        margin: 6px;
+        padding: 10px 16px;
+        background: #F8FAFC;
+        border: 1px solid #E2E8F0;
+        border-radius: 50px;
+        color: var(--text);
+        font-size: 14px;
+        font-weight: 500;
+        transition: all .3s ease;
+    }
+
+        .location-scroll a:hover {
+            background: linear-gradient(135deg, var(--accent), var(--primary));
+            color: #fff;
+            border-color: transparent;
+            transform: translateY(-2px);
+        }
+
+
+/*=========================================
+    SELECTED CITY
+=========================================*/
+
+.selected-city {
+    background: linear-gradient(135deg, var(--accent), var(--primary)) !important;
+    color: #fff !important;
+    border-color: transparent !important;
+    box-shadow: 0 10px 25px rgba(37,99,235,.25);
+}
+
+    .selected-city:hover {
+        color: #fff !important;
+    }
+
+
+/*=========================================
+    NAVBAR MOBILE
+=========================================*/
+
+@media(max-width:991px) {
+
+    .navbar-collapse {
+        background: #ffffff;
+        border-radius: 20px;
+        padding: 20px;
+        margin-top: 15px;
+        border: 1px solid #E2E8F0;
+        box-shadow: 0 20px 50px rgba(15,23,42,.08);
+    }
+
+    .navbar-nav {
+        gap: 5px;
+    }
+
+        .navbar-nav li {
+            width: 100%;
+        }
+
+            .navbar-nav li a {
+                width: 100%;
+                padding: 14px 18px;
+                border-radius: 12px;
+            }
+
+    .btn-consultation {
+        width: 100%;
+        margin-top: 18px;
+        justify-content: center;
+    }
+
+    .mega-dropdown {
+        position: relative;
+        width: 100%;
+        left: 0;
+        top: 0;
+        transform: none;
+        display: block;
+        visibility: visible;
+        opacity: 1;
+        box-shadow: none;
+        border: none;
+        background: #F8FAFC;
+        padding: 15px;
+        margin-top: 10px;
+    }
+
+    .mega-dropdown-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-widget {
+        margin-top: 35px;
+    }
+}
+
+
+/*=========================================
+    TABLET
+=========================================*/
+
+@media(max-width:768px) {
+
+    .section-padding {
+        padding: 70px 0;
+    }
+
+    .section-title {
+        font-size: 34px;
+    }
+
+    .section-subtitle {
+        font-size: 16px;
+    }
+
+    .top-bar {
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .footer-tabs {
+        flex-direction: column;
+    }
+
+        .footer-tabs button {
+            width: 100%;
+        }
+
+    .footer-content {
+        padding: 22px;
+    }
+}
+
+
+/*=========================================
+    MOBILE
+=========================================*/
+
+@media(max-width:576px) {
+
+    .legal-navbar {
+        min-height: 76px;
+    }
+
+    .navbar-brand img {
+        max-height: 56px;
+    }
+
+    .call-btn,
+    .whatsapp-btn {
+        width: 56px;
+        height: 56px;
+        font-size: 24px;
+        right: 15px;
+    }
+
+    .call-btn {
+        bottom: 82px;
+    }
+
+    .whatsapp-btn {
+        bottom: 15px;
+    }
+
+    .card-legal {
+        padding: 28px;
+    }
+
+    .footer-legal {
+        padding: 70px 0 25px;
+    }
+}
+
+
+/*=========================================
+    SMOOTH ANIMATIONS
+=========================================*/
+
+.card-legal,
+.footer-widget,
+.footer-links a,
+.social-icons a,
+.btn-consultation,
+.btn-gold,
+.location-scroll a {
+    transition: all .35s ease;
+}
+
+
+/*=========================================
+    TEXT SELECTION
+=========================================*/
+
+::selection {
+    background: var(--accent);
+    color: #fff;
+}
+
+::-moz-selection {
+    background: var(--accent);
+    color: #fff;
+}
+
+
+/*=========================================
+    SCROLLBAR
+=========================================*/
+
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #EEF2F7;
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient( var(--accent), var(--primary) );
+    border-radius: 20px;
+}
+
+    ::-webkit-scrollbar-thumb:hover {
+        background: linear-gradient( var(--primary), var(--secondary) );
+    }
+
+
+/*=========================================
+    END OF SITE.CSS
+=========================================*/
