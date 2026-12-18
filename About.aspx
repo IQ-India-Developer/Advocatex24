@@ -2,1105 +2,418 @@
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-      <section class="about-hero">
+    <div class="ax24-about-page">
 
-    <div class="container">
+    <!-- =========================================
+         SECTION 1: HERO
+    ========================================== -->
 
-        <div class="row align-items-center">
+    <section class="ax24-about-hero">
+        <div class="container ax24-about-container">
+            <div class="row align-items-center">
 
-            <div class="col-lg-7">
+                <div class="col-lg-7">
+                    <div class="ax24-about-hero-content">
 
-                <span class="hero-tag">
+                        <span class="ax24-about-hero-label">
+                            <i class="fas fa-scale-balanced"></i>
+                            About Advocatex24
+                        </span>
 
-                    About _#SName#_
+                        <h1>
+                            Making Legal Services
+                            <span>More Accessible in _#City#_</span>
+                        </h1>
 
+                        <p>
+                            Advocatex24 is a legal services discovery and information
+                            platform designed to help individuals, families and
+                            businesses explore legal information, understand their
+                            options and connect with relevant legal support.
+                        </p>
+
+                        <p>
+                            Whether you are looking for legal guidance in
+                            _#City#_ or exploring legal services around
+                            _#Area#_, our platform aims to make your search
+                            more organised, accessible and informative.
+                        </p>
+
+                        <div class="ax24-about-hero-actions">
+                            <a href="Contact.aspx" class="ax24-about-btn">
+                                Contact Us
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+
+                            <a href="Practice-Area-in-_#City#_" class="ax24-about-btn-outline">
+                                Explore Legal Services
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-lg-5">
+                    <div class="ax24-about-hero-visual">
+
+                        <div class="ax24-about-hero-decoration"></div>
+
+                        <div class="ax24-about-hero-image-wrap">
+
+                            <img
+                                src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1000&q=85"
+                                class="ax24-about-hero-image"
+                                alt="Legal Services and Legal Support in India"
+                                loading="eager" />
+
+                            <div class="ax24-about-hero-image-overlay"></div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- =========================================
+         SECTION 2: INTRODUCTION
+    ========================================== -->
+
+    <section class="ax24-about-intro">
+        <div class="container ax24-about-container">
+
+            <div class="ax24-about-intro-card">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-8">
+
+                        <span class="ax24-about-kicker">
+                            WHO WE ARE
+                        </span>
+
+                        <h2>
+                            Explore Legal Services with Greater Clarity
+                        </h2>
+
+                        <p>
+                            Understanding legal matters can be challenging when
+                            information is scattered across different sources.
+                            Finding relevant legal professionals, identifying
+                            applicable laws and understanding available legal
+                            options can take considerable time.
+                        </p>
+
+                        <p>
+                            Advocatex24 aims to simplify this initial discovery
+                            process by bringing legal information, practice areas
+                            and legal service resources together in one place.
+                            Our objective is to help people make more informed
+                            decisions when exploring legal support.
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-4">
+
+                        <div class="ax24-about-intro-highlight">
+
+                            <i class="fas fa-lightbulb"></i>
+
+                            <h3>Our Approach</h3>
+
+                            <p>
+                                Clear information, organised legal resources
+                                and a simpler way to explore legal services
+                                in _#City#_ and _#Area#_.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =========================================
+         SECTION 3: ABOUT THE PLATFORM
+    ========================================== -->
+
+    <section class="ax24-about-section ax24-about-platform ax24-about-section">
+
+        <div class="container ax24-about-container">
+
+            <div class="row align-items-center">
+
+                <div class="col-lg-6">
+
+                    <div class="ax24-about-platform-visual">
+
+                        <div class="ax24-about-platform-decoration"></div>
+
+                        <img
+                            src="<%= ResolveUrl("~/Images/about-platform.jpg") %>"
+                            class="ax24-about-platform-image"
+                            alt="Legal Information and Legal Services Platform"
+                            loading="lazy" />
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-6">
+
+                    <div class="ax24-about-platform-content">
+
+                        <span class="ax24-about-kicker">
+                            ABOUT ADVOCATEX24
+                        </span>
+
+                        <h2>
+                            Your Platform to Explore Legal Services in
+                            _#City#_ and _#Area#_
+                        </h2>
+
+                        <p>
+                            Advocatex24 is designed to make the process of
+                            exploring legal services easier to understand.
+                            The platform brings together information about
+                            different legal practice areas, legal topics,
+                            court-related resources and available support options.
+                        </p>
+
+                        <p>
+                            From civil and criminal matters to family disputes,
+                            property concerns, business matters and documentation,
+                            users can explore relevant legal information based
+                            on their requirements.
+                        </p>
+
+                        <p>
+                            Our focus is on providing an organised starting point
+                            for people searching for legal services in their
+                            city and locality.
+                        </p>
+
+                        <ul class="ax24-about-check-list">
+
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Explore different legal practice areas.
+                            </li>
+
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Access useful legal information and resources.
+                            </li>
+
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Discover location-oriented legal service information.
+                            </li>
+
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                Understand available legal support options.
+                            </li>
+
+                        </ul>
+
+                        <a href="Contact.aspx" class="ax24-about-btn">
+                            Get in Touch
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         SECTION 4: MISSION AND VISION
+    ========================================== -->
+
+    <section class="ax24-about-section ax24-about-purpose">
+
+        <div class="container ax24-about-container">
+
+            <div class="ax24-about-heading">
+
+                <span class="ax24-about-kicker">
+                    OUR PURPOSE
                 </span>
 
-                <h1>
-
-                    Your Trusted Legal Partner Across India
-
-                </h1>
+                <h2>Our Mission and Vision</h2>
 
                 <p>
-
-                    _#SName#_ is a platform that helps people find _#Lawyers#_ in India. It is for individuals, families, new companies, businesses and organizations. The people at _#SName#_ want to make it easy for everyone to get help from experienced _#Lawyers#_. They also want to be transparent and make sure the _#Lawyers#_ are professional and care about their clients. _#SName#_ is about making legal services simple and easy to understand which is what people need when they are looking for legal help, from experienced _#Lawyers#_.
+                    We believe that access to understandable legal information
+                    is an important first step towards making informed decisions.
                 </p>
-
-                <div class="hero-buttons">
-
-                    <a href="Contact-Us-in-_#City#_"
-                        class="btn btn-warning">
-
-                        Free Consultation
-
-                    </a>
-
-                    <a href="Practice-Area-in-_#City#_"
-                        class="btn btn-outline-light">
-
-                        Explore Services
-
-                    </a>
-
-                </div>
 
             </div>
 
-            <div class="col-lg-5">
+            <div class="row g-4">
 
-                <img src="https://_#SName#_.com/img/about-hero.jpg"
-                    class="img-fluid">
+                <div class="col-md-6">
+
+                    <div class="ax24-about-purpose-card">
+
+                        <div class="ax24-about-purpose-icon">
+                            <i class="fas fa-bullseye"></i>
+                        </div>
+
+                        <h3>Our Mission</h3>
+
+                        <p>
+                            Our mission is to make legal information and legal
+                            service discovery more accessible, organised and
+                            understandable. We aim to help individuals and
+                            businesses explore relevant legal resources and
+                            identify suitable support options for their needs.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-6">
+
+                    <div class="ax24-about-purpose-card">
+
+                        <div class="ax24-about-purpose-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+
+                        <h3>Our Vision</h3>
+
+                        <p>
+                            Our vision is to build a trusted and accessible
+                            digital destination where people can explore
+                            legal information, understand different legal
+                            practice areas and discover legal service
+                            resources across India.
+                        </p>
+
+                    </div>
+
+                </div>
 
             </div>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
-    <!-- ===================================
-     ABOUT _#SName#_ START
-=================================== -->
 
-<section class="about-company py-5">
+    <!-- =========================================
+         SECTION 5: OUR VALUES
+    ========================================== -->
 
-    <div class="container">
+    <section class="ax24-about-section ax24-about-values">
 
-        <div class="row align-items-center g-5">
+        <div class="container ax24-about-container">
 
-            <!-- Image -->
+            <div class="ax24-about-heading">
 
-            <div class="col-lg-5">
-
-                <div class="about-image">
-
-                    <img src="https://_#SName#_.com/img/about1.jpg"
-                        class="img-fluid rounded-4 shadow-lg"
-                        alt="About _#SName#_">
-
-                </div>
-
-            </div>
-
-            <!-- Content -->
-
-            <div class="col-lg-7">
-
-                <span class="section-tag">
-
-                    Who We Are
-
+                <span class="ax24-about-kicker">
+                    WHAT GUIDES US
                 </span>
 
-                <h2 class="section-title">
-
-                    Making Quality Legal Services Accessible Across India
-
-                </h2>
+                <h2>Our Core Values</h2>
 
                 <p>
-
-                    _#SName#_ is a technology driven platform. It was created to make legal help simple and easy to get for everyone. If you have a legal problem or if you are a startup that needs legal documents or if you are a business that needs legal help all the time _#SName#_ helps you find experienced legal professionals all over India.
+                    The principles that guide our approach to legal information,
+                    service discovery and user experience.
                 </p>
 
-                <p>
+            </div>
 
-                    Every legal problem is different. You might need help with a case or a fight over property or a problem with your family or something else. _#SName#_ has a team of _#Lawyers#_ who can give you practical advice that is just right for you. They can help you with things like consumer complaints, taxation, labour law, cyber law and intellectual property.
-                </p>
+            <div class="row g-4">
 
-                <p>
+                <div class="col-lg-3 col-sm-6">
 
-                    At _#SName#_ we want to make sure you have an experience with the law. We help you find the lawyer, for your problem. Our goal is to make things clear and simple so you can get help from a qualified lawyer. We want to make sure you do not have to worry about things so we make it easy for you to get the help you need from _#SName#_.
-                </p>
+                    <div class="ax24-about-value-card">
 
-                <!-- Statistics -->
-
-                <div class="row mt-4">
-
-                    <div class="col-md-3 col-6">
-
-                        <div class="about-counter">
-
-                            <h3>500+</h3>
-
-                            <span>_#Lawyers#_</span>
-
+                        <div class="ax24-about-value-icon">
+                            <i class="fas fa-shield-alt"></i>
                         </div>
 
+                        <h3>Trust</h3>
+
+                        <p>
+                            We value transparency and aim to provide
+                            clear and responsible information to users.
+                        </p>
+
                     </div>
 
-                    <div class="col-md-3 col-6">
+                </div>
 
-                        <div class="about-counter">
+                <div class="col-lg-3 col-sm-6">
 
-                            <h3>150+</h3>
+                    <div class="ax24-about-value-card">
 
-                            <span>Services</span>
-
+                        <div class="ax24-about-value-icon">
+                            <i class="fas fa-book-open"></i>
                         </div>
 
+                        <h3>Clarity</h3>
+
+                        <p>
+                            We aim to present legal topics and service
+                            information in an organised and understandable way.
+                        </p>
+
                     </div>
 
-                    <div class="col-md-3 col-6">
+                </div>
 
-                        <div class="about-counter">
+                <div class="col-lg-3 col-sm-6">
 
-                            <h3>250+</h3>
+                    <div class="ax24-about-value-card">
 
-                            <span>Cities</span>
-
+                        <div class="ax24-about-value-icon">
+                            <i class="fas fa-users"></i>
                         </div>
 
+                        <h3>Accessibility</h3>
+
+                        <p>
+                            We want users to have a convenient starting
+                            point for exploring legal information and resources.
+                        </p>
+
                     </div>
 
-                    <div class="col-md-3 col-6">
+                </div>
 
-                        <div class="about-counter">
+                <div class="col-lg-3 col-sm-6">
 
-                            <h3>10K+</h3>
+                    <div class="ax24-about-value-card">
 
-                            <span>Clients</span>
-
+                        <div class="ax24-about-value-icon">
+                            <i class="fas fa-handshake"></i>
                         </div>
 
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ===================================
-     ABOUT _#SName#_ END
-=================================== -->
-    <!-- ===================================
-     MISSION & VISION START
-=================================== -->
-
-<section class="mission-section py-5">
-
-    <div class="container">
-
-        <div class="row justify-content-center mb-5">
-
-            <div class="col-lg-10 text-center">
-
-                <span class="section-tag">
-                    Our Purpose
-                </span>
-
-                <h2 class="section-title">
-                    Our Mission, Vision & Commitment
-                </h2>
-
-                <p class="section-description">
-
-                    _#SName#_ is committed to transforming the way people access legal services by combining technology, transparency, and professional legal expertise. Our goal is to make legal assistance more accessible, efficient, and trustworthy for clients across India.
-
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="row g-4">
-
-            <!-- Mission -->
-
-            <div class="col-lg-4">
-
-                <div class="mission-card">
-
-                    <div class="mission-icon">
-
-                        <i class="fas fa-bullseye"></i>
-
-                    </div>
-
-                    <h3>
-
-                        Our Mission
-
-                    </h3>
-
-                    <p>
-
-                        To simplify access to quality legal services by connecting individuals, businesses, and organizations with experienced legal professionals across India while ensuring transparency, professionalism, and client satisfaction.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Vision -->
-
-            <div class="col-lg-4">
-
-                <div class="mission-card">
-
-                    <div class="mission-icon">
-
-                        <i class="fas fa-eye"></i>
-
-                    </div>
-
-                    <h3>
-
-                        Our Vision
-
-                    </h3>
-
-                    <p>
-
-                        To become India's most trusted digital legal platform by making professional legal guidance accessible to everyone through innovation, ethical practices, and a client-focused approach.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Commitment -->
-
-            <div class="col-lg-4">
-
-                <div class="mission-card">
-
-                    <div class="mission-icon">
-
-                        <i class="fas fa-handshake"></i>
-
-                    </div>
-
-                    <h3>
-
-                        Our Commitment
-
-                    </h3>
-
-                    <p>
-
-                        We are committed to helping clients find experienced _#Lawyers#_, receive reliable legal guidance, and navigate legal processes with confidence while maintaining professionalism and confidentiality.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ===================================
-     MISSION & VISION END
-=================================== -->
-    <!-- ===================================
-     WHY CLIENTS TRUST US START
-=================================== -->
-
-<section class="trust-section py-5">
-
-    <div class="container">
-
-        <div class="row justify-content-center mb-5">
-
-            <div class="col-lg-10 text-center">
-
-                <span class="section-tag">
-                    Why Choose Us
-                </span>
-
-                <h2 class="section-title">
-                    Why Clients Trust _#SName#_
-                </h2>
-
-                <p class="section-description">
-
-                    _#SName#_ is dedicated to delivering professional legal assistance with transparency, integrity, and efficiency. Our platform is designed to help individuals and businesses connect with experienced _#Lawyers#_ while ensuring a smooth and reliable legal experience.
-
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="row g-4">
-
-            <!-- Card 1 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="trust-card">
-
-                    <div class="trust-icon">
-
-                        <i class="fas fa-user-shield"></i>
-
-                    </div>
-
-                    <h4>
-
-                        Experienced _#Lawyers#_
-
-                    </h4>
-
-                    <p>
-
-                        Connect with experienced legal professionals across multiple practice areas to receive practical legal guidance.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Card 2 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="trust-card">
-
-                    <div class="trust-icon">
-
-                        <i class="fas fa-balance-scale"></i>
-
-                    </div>
-
-                    <h4>
-
-                        150+ Legal Services
-
-                    </h4>
-
-                    <p>
-
-                        Access comprehensive legal solutions covering criminal, civil, corporate, property, family, taxation, labour, cyber law, and more.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Card 3 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="trust-card">
-
-                    <div class="trust-icon">
-
-                        <i class="fas fa-map-marked-alt"></i>
-
-                    </div>
-
-                    <h4>
-
-                        PAN India Presence
-
-                    </h4>
-
-                    <p>
-
-                        Find experienced _#Lawyers#_ across major cities, districts, and courts throughout India.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Card 4 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="trust-card">
-
-                    <div class="trust-icon">
-
-                        <i class="fas fa-lock"></i>
-
-                    </div>
-
-                    <h4>
-
-                        Confidential Consultation
-
-                    </h4>
-
-                    <p>
-
-                        Your legal discussions and personal information are handled with professionalism and confidentiality.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Card 5 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="trust-card">
-
-                    <div class="trust-icon">
-
-                        <i class="fas fa-headset"></i>
-
-                    </div>
-
-                    <h4>
-
-                        Responsive Support
-
-                    </h4>
-
-                    <p>
-
-                        Our dedicated support team assists you throughout your legal journey and helps connect you with suitable _#Lawyers#_.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Card 6 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="trust-card">
-
-                    <div class="trust-icon">
-
-                        <i class="fas fa-handshake"></i>
-
-                    </div>
-
-                    <h4>
-
-                        Transparent Process
-
-                    </h4>
-
-                    <p>
-
-                        We focus on clear communication, ethical practices, and a client-first approach at every stage.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ===================================
-     WHY CLIENTS TRUST US END
-=================================== -->
-    <!-- ===================================
-     OUR CORE VALUES START
-=================================== -->
-
-<section class="core-values-section py-5">
-
-    <div class="container">
-
-        <div class="row justify-content-center mb-5">
-
-            <div class="col-lg-10 text-center">
-
-                <span class="section-tag">
-                    Our Core Values
-                </span>
-
-                <h2 class="section-title">
-                    The Principles That Guide Everything We Do
-                </h2>
-
-                <p class="section-description">
-
-                    At _#SName#_, our work is driven by strong professional values. These principles shape every client interaction, legal consultation, and service we provide, ensuring trust, transparency, and excellence.
-
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="row g-4">
-
-            <!-- Integrity -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="value-card">
-
-                    <div class="value-icon">
-
-                        <i class="fas fa-scale-balanced"></i>
-
-                    </div>
-
-                    <h4>Integrity</h4>
-
-                    <p>
-
-                        We believe in honesty, ethical conduct, and professional responsibility while helping clients navigate legal matters.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Client First -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="value-card">
-
-                    <div class="value-icon">
-
-                        <i class="fas fa-users"></i>
-
-                    </div>
-
-                    <h4>Client First</h4>
-
-                    <p>
-
-                        Every legal solution is developed with the client's goals, interests, and long-term success in mind.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Excellence -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="value-card">
-
-                    <div class="value-icon">
-
-                        <i class="fas fa-award"></i>
-
-                    </div>
-
-                    <h4>Professional Excellence</h4>
-
-                    <p>
-
-                        We strive to maintain the highest standards of legal professionalism, quality, and client service.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Confidentiality -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="value-card">
-
-                    <div class="value-icon">
-
-                        <i class="fas fa-user-lock"></i>
-
-                    </div>
-
-                    <h4>Confidentiality</h4>
-
-                    <p>
-
-                        We understand the importance of privacy and ensure that client information is handled securely and responsibly.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Accessibility -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="value-card">
-
-                    <div class="value-icon">
-
-                        <i class="fas fa-globe-asia"></i>
-
-                    </div>
-
-                    <h4>Accessibility</h4>
-
-                    <p>
-
-                        Our platform is designed to make legal services more accessible for individuals and businesses across India.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Innovation -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="value-card">
-
-                    <div class="value-icon">
-
-                        <i class="fas fa-lightbulb"></i>
-
-                    </div>
-
-                    <h4>Innovation</h4>
-
-                    <p>
-
-                        We continuously improve our platform using modern technology to simplify legal consultation and client support.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ===================================
-     OUR CORE VALUES END
-=================================== -->
-    <!-- ===================================
-     PRACTICE AREAS START
-=================================== -->
-
-<section class="practice-area-section py-5">
-
-    <div class="container">
-
-        <div class="row justify-content-center mb-5">
-
-            <div class="col-lg-10 text-center">
-
-                <span class="section-tag">
-                    Practice Areas
-                </span>
-
-                <h2 class="section-title">
-                    Comprehensive Legal Expertise Across Multiple Practice Areas
-                </h2>
-
-                <p class="section-description">
-
-                    _#SName#_ provides access to experienced legal professionals across a broad range of practice areas. Whether you need legal advice, documentation, litigation support, dispute resolution, or court representation, we help you connect with _#Lawyers#_ who understand your legal requirements.
-
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="row g-4">
-
-            <!-- Criminal -->
-
-            <div class="col-lg-3 col-md-6">
-
-                <div class="practice-card">
-
-                    <i class="fas fa-gavel"></i>
-
-                    <h4>Criminal Law</h4>
-
-                    <p>
-
-                        FIR, Bail, Trial, Appeals, NDPS, White Collar Crime, Cyber Crime and Criminal Defence.
-
-                    </p>
-
-                    <a href="Criminal-_#Lawyer#_-in-_#City#_">
-
-                        Learn More
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <!-- Family -->
-
-            <div class="col-lg-3 col-md-6">
-
-                <div class="practice-card">
-
-                    <i class="fas fa-users"></i>
-
-                    <h4>Family Law</h4>
-
-                    <p>
-
-                        Divorce, Child Custody, Maintenance, Domestic Violence and Matrimonial Matters.
-
-                    </p>
-
-                    <a href="Matrimonial-_#Lawyer#_-in-_#City#_">
-
-                        Learn More
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <!-- Property -->
-
-            <div class="col-lg-3 col-md-6">
-
-                <div class="practice-card">
-
-                    <i class="fas fa-home"></i>
-
-                    <h4>Property Law</h4>
-
-                    <p>
-
-                        Property Verification, Partition, Registration, Land Disputes and Real Estate Litigation.
-
-                    </p>
-
-                    <a href="Property-_#Lawyer#_-in-_#City#_">
-
-                        Learn More
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <!-- Corporate -->
-
-            <div class="col-lg-3 col-md-6">
-
-                <div class="practice-card">
-
-                    <i class="fas fa-briefcase"></i>
-
-                    <h4>Corporate Law</h4>
-
-                    <p>
-
-                        Company Law, Compliance, Contracts, Mergers and Business Advisory.
-
-                    </p>
-
-                    <a href="Corporate-_#Lawyer#_-in-_#City#_">
-
-                        Learn More
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <!-- Consumer -->
-
-            <div class="col-lg-3 col-md-6">
-
-                <div class="practice-card">
-
-                    <i class="fas fa-shopping-cart"></i>
-
-                    <h4>Consumer Law</h4>
-
-                    <p>
-
-                        Consumer Complaints, Compensation Claims and Product Liability Matters.
-
-                    </p>
-
-                    <a href="Consumer-_#Lawyer#_-in-_#City#_">
-
-                        Learn More
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <!-- Arbitration -->
-
-            <div class="col-lg-3 col-md-6">
-
-                <div class="practice-card">
-
-                    <i class="fas fa-handshake"></i>
-
-                    <h4>Arbitration & ADR</h4>
-
-                    <p>
-
-                        Arbitration, Mediation, Conciliation and Commercial Dispute Resolution.
-
-                    </p>
-
-                    <a href="Arbitration-_#Lawyer#_-in-_#City#_">
-
-                        Learn More
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <!-- Cyber -->
-
-            <div class="col-lg-3 col-md-6">
-
-                <div class="practice-card">
-
-                    <i class="fas fa-shield-alt"></i>
-
-                    <h4>Cyber Law</h4>
-
-                    <p>
-
-                        Online Fraud, Hacking, Data Privacy, Digital Evidence and IT Act Matters.
-
-                    </p>
-
-                    <a href="Cyber-Crime-_#Lawyer#_-in-_#City#_">
-
-                        Learn More
-
-                    </a>
-
-                </div>
-
-            </div>
-
-            <!-- Constitutional -->
-
-            <div class="col-lg-3 col-md-6">
-
-                <div class="practice-card">
-
-                    <i class="fas fa-landmark"></i>
-
-                    <h4>Constitutional Law</h4>
-
-                    <p>
-
-                        Writ Petitions, PIL, Fundamental Rights and Constitutional Remedies.
-
-                    </p>
-
-                    <a href="Writ-Petition-_#Lawyer#_-in-_#City#_">
-
-                        Learn More
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ===================================
-     PRACTICE AREAS END
-=================================== -->
-    <!-- ===================================
-     OUR LEGAL PROCESS START
-=================================== -->
-
-<section class="legal-process-section py-5">
-
-    <div class="container">
-
-        <div class="row justify-content-center mb-5">
-
-            <div class="col-lg-10 text-center">
-
-                <span class="section-tag">
-                    Our Legal Process
-                </span>
-
-                <h2 class="section-title">
-                    A Simple & Transparent Legal Journey
-                </h2>
-
-                <p class="section-description">
-
-                    At _#SName#_, we follow a structured legal process that ensures every client receives professional guidance, timely communication, and the right legal support from consultation to resolution.
-
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="row g-4">
-
-            <!-- Step 1 -->
-
-            <div class="col-lg-6">
-
-                <div class="legal-process-card">
-
-                    <div class="process-count">01</div>
-
-                    <div class="process-content">
-
-                        <i class="fas fa-phone-volume"></i>
-
-                        <h4>Initial Consultation</h4>
+                        <h3>Responsibility</h3>
 
                         <p>
-
-                            Share your legal issue with our team through phone, WhatsApp, email, or our online consultation form.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Step 2 -->
-
-            <div class="col-lg-6">
-
-                <div class="legal-process-card">
-
-                    <div class="process-count">02</div>
-
-                    <div class="process-content">
-
-                        <i class="fas fa-folder-open"></i>
-
-                        <h4>Case Assessment</h4>
-
-                        <p>
-
-                            We carefully understand your legal matter, review the available information, and determine the appropriate legal approach.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Step 3 -->
-
-            <div class="col-lg-6">
-
-                <div class="legal-process-card">
-
-                    <div class="process-count">03</div>
-
-                    <div class="process-content">
-
-                        <i class="fas fa-user-tie"></i>
-
-                        <h4>_#Lawyer#_ Assignment</h4>
-
-                        <p>
-
-                            Based on your legal requirements, we help connect you with a _#Lawyer#_ experienced in the relevant area of law.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Step 4 -->
-
-            <div class="col-lg-6">
-
-                <div class="legal-process-card">
-
-                    <div class="process-count">04</div>
-
-                    <div class="process-content">
-
-                        <i class="fas fa-gavel"></i>
-
-                        <h4>Legal Action</h4>
-
-                        <p>
-
-                            Your _#Lawyer#_ assists with legal notices, documentation, negotiations, litigation, hearings, or court representation as required.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Step 5 -->
-
-            <div class="col-lg-12">
-
-                <div class="legal-process-card process-last">
-
-                    <div class="process-count">05</div>
-
-                    <div class="process-content">
-
-                        <i class="fas fa-check-circle"></i>
-
-                        <h4>Resolution & Continued Support</h4>
-
-                        <p>
-
-                            We remain committed to supporting clients throughout the legal process and beyond, helping with compliance, appeals, follow-up actions, and future legal requirements.
-
+                            We encourage informed decisions and responsible
+                            engagement with legal professionals.
                         </p>
 
                     </div>
@@ -1111,247 +424,95 @@
 
         </div>
 
-    </div>
+    </section>
 
-</section>
 
-<!-- ===================================
-     OUR LEGAL PROCESS END
-=================================== -->
-    <!-- ===================================
-     OUR LEGAL TEAM START
-=================================== -->
+    <!-- =========================================
+         SECTION 6: LEGAL SUPPORT AREAS
+    ========================================== -->
 
-<section class="legal-team-section py-5">
+    <section class="ax24-about-section ax24-about-support">
 
-    <div class="container">
+        <div class="container ax24-about-container">
 
-        <div class="row justify-content-center mb-5">
+            <div class="ax24-about-support-box">
 
-            <div class="col-lg-10 text-center">
+                <div class="row align-items-center">
 
-                <span class="section-tag">
-                    Our Legal Network
-                </span>
+                    <div class="col-lg-7">
 
-                <h2 class="section-title">
-                    Experienced Legal Professionals Across Diverse Practice Areas
-                </h2>
+                        <span class="ax24-about-kicker">
+                            EXPLORE LEGAL INFORMATION
+                        </span>
 
-                <p class="section-description">
-
-                    _#SName#_ connects clients with experienced legal professionals across India. Our network includes advocates and legal consultants with expertise in criminal law, civil litigation, corporate advisory, family law, property disputes, constitutional law, arbitration, taxation, labour law, cyber law, and many other practice areas.
-
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="row g-4">
-
-            <!-- Card 1 -->
-
-            <div class="col-lg-3 col-md-6">
-
-                <div class="team-card">
-
-                    <img src="https://_#SName#_.com/img/criminal-lawyer.jpg"
-                        class="img-fluid"
-                        alt="Criminal _#Lawyer#_">
-
-                    <div class="team-content">
-
-                        <span>Criminal Law</span>
-
-                        <h4>Criminal Defence _#Lawyers#_</h4>
+                        <h2>
+                            Different Legal Practice Areas Under One Platform
+                        </h2>
 
                         <p>
-
-                            Assistance with bail, FIRs, trials, appeals, NDPS cases, cyber crime, and white-collar crime matters.
-
+                            Legal requirements can vary depending on the nature
+                            of a matter. Advocatex24 helps users explore
+                            information across different legal practice areas
+                            and understand where to begin.
                         </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Card 2 -->
-
-            <div class="col-lg-3 col-md-6">
-
-                <div class="team-card">
-
-                    <img src="https://_#SName#_.com/img/family-lawyer.jpg"
-                        class="img-fluid"
-                        alt="Family _#Lawyer#_">
-
-                    <div class="team-content">
-
-                        <span>Family Law</span>
-
-                        <h4>Family & Divorce _#Lawyers#_</h4>
 
                         <p>
-
-                            Guidance for divorce, maintenance, domestic violence, child custody, guardianship, and matrimonial disputes.
-
+                            Whether you are researching a personal legal issue
+                            or looking for information related to a business
+                            requirement, explore the available categories
+                            to learn more.
                         </p>
 
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Card 3 -->
-
-            <div class="col-lg-3 col-md-6">
-
-                <div class="team-card">
-
-                    <img src="https://_#SName#_.com/img/corporate-lawyer.jpg"
-                        class="img-fluid"
-                        alt="Corporate _#Lawyer#_">
-
-                    <div class="team-content">
-
-                        <span>Corporate Law</span>
-
-                        <h4>Corporate Legal Advisors</h4>
-
-                        <p>
-
-                            Company law, compliance, commercial contracts, mergers, acquisitions, and business advisory services.
-
-                        </p>
+                        <a href="Practice-Area-in-_#City#_" class="ax24-about-btn">
+                            Explore Practice Areas
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
 
                     </div>
 
-                </div>
+                    <div class="col-lg-5">
 
-            </div>
+                        <div class="ax24-about-support-list">
 
-            <!-- Card 4 -->
+                            <div class="ax24-about-support-item">
+                                <i class="fas fa-check-circle"></i>
+                                Civil Law
+                            </div>
 
-            <div class="col-lg-3 col-md-6">
+                            <div class="ax24-about-support-item">
+                                <i class="fas fa-check-circle"></i>
+                                Criminal Law
+                            </div>
 
-                <div class="team-card">
+                            <div class="ax24-about-support-item">
+                                <i class="fas fa-check-circle"></i>
+                                Family Law
+                            </div>
 
-                    <img src="https://_#SName#_.com/img/property-lawyer.jpg"
-                        class="img-fluid"
-                        alt="Property _#Lawyer#_">
+                            <div class="ax24-about-support-item">
+                                <i class="fas fa-check-circle"></i>
+                                Property Law
+                            </div>
 
-                    <div class="team-content">
+                            <div class="ax24-about-support-item">
+                                <i class="fas fa-check-circle"></i>
+                                Corporate Law
+                            </div>
 
-                        <span>Property Law</span>
+                            <div class="ax24-about-support-item">
+                                <i class="fas fa-check-circle"></i>
+                                Consumer Law
+                            </div>
 
-                        <h4>Property Law Experts</h4>
+                            <div class="ax24-about-support-item">
+                                <i class="fas fa-check-circle"></i>
+                                Labour Law
+                            </div>
 
-                        <p>
-
-                            Property verification, registration, title disputes, partition suits, and real estate litigation.
-
-                        </p>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ===================================
-     OUR LEGAL TEAM END
-=================================== -->
-    <!-- ===================================
-     OUR PRESENCE START
-=================================== -->
-
-<section class="presence-section py-5">
-
-    <div class="container">
-
-        <div class="row align-items-center g-5">
-
-            <!-- Left -->
-
-            <div class="col-lg-6">
-
-                <span class="section-tag">
-
-                    PAN India Presence
-
-                </span>
-
-                <h2 class="section-title">
-
-                    Delivering Legal Assistance Across India
-
-                </h2>
-
-                <p class="section-description">
-
-                    _#SName#_ helps people over India by linking them with skilled _#Lawyers#_, in big cities, small towns and courts. If you need advice from a lawyer help with a court case someone to write your documents or a lawyer to represent you our platform makes it easy to find legal help no matter where you are.
-                </p>
-
-                <p>
-
-                    Our list of _#Lawyers#_ keeps growing which means people, new businesses, big businesses and groups can get expert legal help with different kinds of legal issues. We want to make it easy for everyone to get help using technology and we focus on being open, professional and making sure our clients are happy.
-                </p>
-
-                <div class="row mt-4">
-
-                    <div class="col-6">
-
-                        <div class="presence-counter">
-
-                            <h3>250+</h3>
-
-                            <span>Cities Covered</span>
-
-                        </div>
-
-                    </div>
-
-                    <div class="col-6">
-
-                        <div class="presence-counter">
-
-                            <h3>500+</h3>
-
-                            <span>Legal Professionals</span>
-
-                        </div>
-
-                    </div>
-
-                    <div class="col-6 mt-4">
-
-                        <div class="presence-counter">
-
-                            <h3>150+</h3>
-
-                            <span>Practice Areas</span>
-
-                        </div>
-
-                    </div>
-
-                    <div class="col-6 mt-4">
-
-                        <div class="presence-counter">
-
-                            <h3>10K+</h3>
-
-                            <span>Clients Assisted</span>
+                            <div class="ax24-about-support-item">
+                                <i class="fas fa-check-circle"></i>
+                                Documentation
+                            </div>
 
                         </div>
 
@@ -1361,134 +522,190 @@
 
             </div>
 
-            <!-- Right -->
+        </div>
 
-            <div class="col-lg-6">
+    </section>
 
-                <img src="https://_#SName#_.com/img/about2.jpg"
-                     class="img-fluid"
-                     alt="_#SName#_ Presence Across India">
+
+    <!-- =========================================
+         SECTION 7: LOCATION-BASED INFORMATION
+    ========================================== -->
+
+    <section class="ax24-about-section ax24-about-location">
+
+        <div class="container ax24-about-container">
+
+            <div class="ax24-about-location-card">
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-8">
+
+                        <span class="ax24-about-kicker">
+                            LOCAL LEGAL INFORMATION
+                        </span>
+
+                        <h2>
+                            Explore Legal Services in _#City#_ and _#Area#_
+                        </h2>
+
+                        <p>
+                            Finding relevant legal information often begins
+                            with understanding the services available in
+                            your location. Advocatex24 aims to organise
+                            location-oriented legal information so users
+                            can explore relevant resources more conveniently.
+                        </p>
+
+                        <p>
+                            Explore legal practice areas, understand common
+                            legal concerns and discover available legal
+                            service resources related to _#City#_ and
+                            _#Area#_.
+                        </p>
+
+                    </div>
+
+                    <div class="col-lg-4">
+
+                        <div class="ax24-about-location-highlight">
+
+                            <i class="fas fa-map-marker-alt"></i>
+
+                            <h3>Local Legal Discovery</h3>
+
+                            <p>
+                                Explore legal information relevant to your
+                                city, area and requirements.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
 
             </div>
 
         </div>
 
-    </div>
+    </section>
 
-</section>
 
-<!-- ===================================
-     OUR PRESENCE END
-=================================== -->
-    <!-- ===================================
-     ABOUT CTA START
-=================================== -->
+    <!-- =========================================
+         SECTION 8: LEGALEX SERVICES LLP
+    ========================================== -->
 
-<section class="about-cta-section py-5">
+    <section class="ax24-about-section">
 
-    <div class="container">
+        <div class="container ax24-about-container">
 
-        <div class="row justify-content-center">
+            <div class="row align-items-center">
 
-            <div class="col-lg-10 text-center">
+                <div class="col-lg-7">
 
-                <span class="cta-tag">
+                    <span class="ax24-about-kicker">
+                        OUR ORGANISATION
+                    </span>
 
-                    Ready to Get Legal Assistance?
+                    <h2 style="font-size:32px; margin:12px 0 20px;">
+                        Powered by Legalex Services LLP
+                    </h2>
 
+                    <p>
+                        Advocatex24 is associated with Legalex Services LLP.
+                        The platform reflects our focus on developing accessible
+                        digital resources that help people explore legal
+                        information and legal service options.
+                    </p>
+
+                    <p>
+                        Through Advocatex24, we aim to create a structured
+                        online experience where users can discover legal
+                        topics, explore practice areas and access relevant
+                        information according to their requirements.
+                    </p>
+
+                    <p>
+                        Our objective is to make the initial process of
+                        understanding and exploring legal services simpler
+                        through a user-friendly digital platform.
+                    </p>
+
+                </div>
+
+                <div class="col-lg-5">
+
+                    <div style="padding:35px; text-align:center; border:1px solid #e5eaf0; border-radius:13px; background:#f7f9fc;">
+
+                        <%-- Replace this placeholder with your actual company logo.
+                        Uncomment the image below and update the image path.
+
+                        <img src="<%= ResolveUrl("~/Images/Legalex-Services-Logo.png") %>"
+                             alt="Legalex Services LLP Logo"
+                             style="width:180px; height:120px; object-fit:contain;" />
+
+                        --%>
+
+                        <div style="font-size:42px; color:#d5ad62;">
+                            <i class="fas fa-building"></i>
+                        </div>
+
+                        <h3 style="margin-top:15px;">
+                            Legalex Services LLP
+                        </h3>
+
+                        <p style="font-size:11px; margin-bottom:0;">
+                            Building accessible digital resources
+                            for legal service discovery.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =========================================
+         SECTION 9: FINAL CTA
+    ========================================== -->
+
+    <section class="ax24-about-cta">
+
+        <div class="container ax24-about-container">
+
+            <div class="ax24-about-cta-content">
+
+                <span class="ax24-about-kicker">
+                    START EXPLORING
                 </span>
 
                 <h2>
-
-                    Connect With Experienced _#Lawyers#_ Across India
-
+                    Looking for Legal Information or Support?
                 </h2>
 
                 <p>
-
-                    Whether you need legal advice, court representation, documentation, dispute resolution, or business legal support, _#SName#_ helps you connect with experienced legal professionals. Share your legal concern today and take the first step toward the right legal solution.
-
+                    Explore legal practice areas, discover useful legal
+                    information and learn about available legal service
+                    resources for your requirements in _#City#_ and
+                    _#Area#_.
                 </p>
 
-                <div class="cta-buttons mt-5">
+                <div class="ax24-about-cta-actions">
 
-                    <a href="Contact-Us-in-_#City#_" class="btn btn-warning btn-lg me-3 mb-3">
-
-                        <i class="fas fa-calendar-check me-2"></i>
-
-                        Book Free Consultation
-
+                    <a href="Practice-Area-in-_#City#_" class="ax24-about-btn">
+                        Explore Legal Services
+                        <i class="fas fa-arrow-right"></i>
                     </a>
 
-                    <a href="tel:+919555580458" class="btn btn-light btn-lg me-3 mb-3">
-
-                        <i class="fas fa-phone-alt me-2"></i>
-
-                        Call Now
-
+                    <a href="Contact.aspx" class="ax24-about-btn-outline">
+                        Contact Us
                     </a>
-
-                    <a href="https://wa.me/919555580458"
-                        target="_blank"
-                        class="btn btn-success btn-lg mb-3">
-
-                        <i class="fab fa-whatsapp me-2"></i>
-
-                        WhatsApp Us
-
-                    </a>
-
-                </div>
-
-                <div class="row mt-5">
-
-                    <div class="col-md-3 col-6">
-
-                        <div class="cta-stat">
-
-                            <h3>500+</h3>
-
-                            <span>_#Lawyers#_</span>
-
-                        </div>
-
-                    </div>
-
-                    <div class="col-md-3 col-6">
-
-                        <div class="cta-stat">
-
-                            <h3>150+</h3>
-
-                            <span>Practice Areas</span>
-
-                        </div>
-
-                    </div>
-
-                    <div class="col-md-3 col-6">
-
-                        <div class="cta-stat">
-
-                            <h3>250+</h3>
-
-                            <span>Cities</span>
-
-                        </div>
-
-                    </div>
-
-                    <div class="col-md-3 col-6">
-
-                        <div class="cta-stat">
-
-                            <h3>10K+</h3>
-
-                            <span>Happy Clients</span>
-
-                        </div>
-
-                    </div>
 
                 </div>
 
@@ -1496,11 +713,33 @@
 
         </div>
 
-    </div>
+    </section>
 
-</section>
 
-<!-- ===================================
-     ABOUT CTA END
-=================================== -->
+    <!-- =========================================
+         SECTION 10: DISCLAIMER
+    ========================================== -->
+
+    <section style="padding:25px 0; background:#fff; border-top:1px solid #e5eaf0;">
+
+        <div class="container ax24-about-container">
+
+            <p style="margin:0; font-size:10px; line-height:1.8; text-align:center;">
+
+                <strong>Disclaimer:</strong>
+                Advocatex24 is a legal information and service discovery
+                platform. Information available on the website is intended
+                for general informational purposes and should not be treated
+                as legal advice. Users should consult a qualified legal
+                professional for advice concerning their specific matters.
+                No particular legal outcome is guaranteed.
+
+            </p>
+
+        </div>
+
+    </section>
+
+</div>
+
 </asp:Content>

@@ -81,7 +81,12 @@
     <Content Include="CopyrightLawyer.aspx" />
     <Content Include="CorporateLawyer.aspx" />
     <Content Include="CriminalLawyer.aspx" />
+    <Content Include="css\about.css" />
     <Content Include="css\allpage.css" />
+    <Content Include="css\bns.css" />
+    <Content Include="css\contact.css" />
+    <Content Include="css\home.css" />
+    <Content Include="css\IPC.css" />
     <Content Include="css\page.css" />
     <Content Include="css\site.css" />
     <Content Include="CyberCrimeLawyer.aspx" />
@@ -101,10 +106,12 @@
     <Content Include="img\corporate-lawyer.jpg" />
     <Content Include="img\criminal-lawyer.jpg" />
     <Content Include="img\family-lawyer.jpg" />
+    <Content Include="img\Legalex_logo.png" />
     <Content Include="img\practice-area.jpg" />
     <Content Include="img\property-lawyer.jpg" />
     <Content Include="ImmigrationLawyer.aspx" />
     <Content Include="IntellectualPropertyLawyer.aspx" />
+    <Content Include="IPC.aspx" />
     <Content Include="js\site.js" />
     <Content Include="LabourLawyer.aspx" />
     <Content Include="LegalNoticeLawyer.aspx" />
@@ -296,6 +303,13 @@
     </Compile>
     <Compile Include="IntellectualPropertyLawyer.aspx.designer.cs">
       <DependentUpon>IntellectualPropertyLawyer.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="IPC.aspx.cs">
+      <DependentUpon>IPC.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="IPC.aspx.designer.cs">
+      <DependentUpon>IPC.aspx</DependentUpon>
     </Compile>
     <Compile Include="LabourLawyer.aspx.cs">
       <DependentUpon>LabourLawyer.aspx</DependentUpon>

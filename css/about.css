@@ -1,0 +1,651 @@
+﻿
+/* =========================================================
+   ADVOCATEX24 - ABOUT PAGE
+   Prefix: ax24-about-
+========================================================= */
+
+.ax24-about-page {
+    --about-navy: #10233f;
+    --about-dark: #09182d;
+    --about-blue: #1c4775;
+    --about-blue-light: #eaf1f8;
+    --about-gold: #d5ad62;
+    --about-text: #35445a;
+    --about-muted: #6d7b8e;
+    --about-light: #f7f9fc;
+    --about-border: #e5eaf0;
+    color: var(--about-text);
+    font-family: 'Poppins', sans-serif;
+    overflow: hidden;
+}
+
+    .ax24-about-page * {
+        box-sizing: border-box;
+    }
+
+.ax24-about-container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.ax24-about-section {
+    padding: 85px 0;
+}
+
+.ax24-about-page h1,
+.ax24-about-page h2,
+.ax24-about-page h3,
+.ax24-about-page h4 {
+    color: var(--about-navy);
+    font-weight: 700;
+    line-height: 1.35;
+}
+
+.ax24-about-page p {
+    color: var(--about-muted);
+    font-size: 13px;
+    line-height: 1.95;
+    margin-bottom: 16px;
+}
+
+.ax24-about-kicker {
+    color: #a77b34;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.ax24-about-heading {
+    margin-bottom: 45px;
+    text-align: center;
+}
+
+    .ax24-about-heading h2 {
+        margin: 12px 0 16px;
+        font-size: clamp(27px, 3vw, 39px);
+        letter-spacing: -0.7px;
+    }
+
+    .ax24-about-heading p {
+        max-width: 750px;
+        margin: 0 auto;
+    }
+
+.ax24-about-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 48px;
+    padding: 12px 23px;
+    border: 1px solid var(--about-gold);
+    border-radius: 6px;
+    background: var(--about-gold);
+    color: var(--about-dark);
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all .3s ease;
+}
+
+    .ax24-about-btn:hover {
+        background: #e5c27f;
+        color: var(--about-dark);
+        transform: translateY(-3px);
+    }
+
+/* =========================
+   HERO
+========================= */
+
+.ax24-about-hero {
+    position: relative;
+    padding: 105px 0;
+    overflow: hidden;
+    background: linear-gradient(120deg, #09182d, #102c4d 60%, #1a4168);
+}
+
+    .ax24-about-hero::before {
+        content: "";
+        position: absolute;
+        width: 480px;
+        height: 480px;
+        right: -180px;
+        top: -240px;
+        border: 1px solid rgba(213,173,98,.2);
+        border-radius: 50%;
+    }
+
+    .ax24-about-hero::after {
+        content: "";
+        position: absolute;
+        width: 350px;
+        height: 350px;
+        left: -180px;
+        bottom: -220px;
+        border: 1px solid rgba(255,255,255,.1);
+        border-radius: 50%;
+    }
+
+.ax24-about-hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.ax24-about-hero-label {
+    display: inline-flex;
+    padding: 9px 15px;
+    border: 1px solid rgba(213,173,98,.35);
+    border-radius: 50px;
+    background: rgba(213,173,98,.1);
+    color: #f1d69f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.ax24-about-hero h1 {
+    max-width: 700px;
+    margin: 23px 0 20px;
+    color: #fff;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1.5px;
+}
+
+    .ax24-about-hero h1 span {
+        color: var(--about-gold);
+    }
+
+.ax24-about-hero p {
+    max-width: 650px;
+    color: rgba(255,255,255,.78);
+    font-size: 14px;
+    line-height: 1.95;
+}
+
+.ax24-about-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+    margin-top: 28px;
+}
+
+.ax24-about-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 12px 22px;
+    border: 1px solid rgba(255,255,255,.55);
+    border-radius: 6px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+    .ax24-about-btn-outline:hover {
+        background: #fff;
+        color: var(--about-navy);
+    }
+
+.ax24-about-hero-visual {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+}
+
+.ax24-about-hero-image-wrap {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    overflow: hidden;
+    border: 6px solid rgba(255,255,255,.12);
+    border-radius: 180px 180px 15px 15px;
+    box-shadow: 0 25px 60px rgba(0,0,0,.25);
+}
+
+.ax24-about-hero-image {
+    display: block;
+    width: 100% !important;
+    max-width: none !important;
+    height: 100% !important;
+    object-fit: cover;
+    object-position: center;
+}
+
+.ax24-about-hero-image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 55%, rgba(8,23,43,.4));
+    pointer-events: none;
+}
+
+.ax24-about-hero-decoration {
+    position: absolute;
+    top: 30px;
+    right: -25px;
+    width: 100px;
+    height: 100px;
+    border: 2px solid var(--about-gold);
+    border-radius: 50%;
+}
+
+/* =========================
+   INTRO
+========================= */
+
+.ax24-about-intro {
+    padding: 65px 0;
+    background: #fff;
+}
+
+.ax24-about-intro-card {
+    padding: 40px;
+    border: 1px solid var(--about-border);
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 15px 45px rgba(16,35,63,.07);
+}
+
+    .ax24-about-intro-card h2 {
+        margin: 12px 0 17px;
+        font-size: 29px;
+    }
+
+.ax24-about-intro-highlight {
+    height: 100%;
+    padding: 27px;
+    border-left: 4px solid var(--about-gold);
+    border-radius: 10px;
+    background: var(--about-blue-light);
+}
+
+    .ax24-about-intro-highlight i {
+        margin-bottom: 14px;
+        color: #a77b34;
+        font-size: 27px;
+    }
+
+    .ax24-about-intro-highlight h3 {
+        font-size: 19px;
+    }
+
+/* =========================
+   ABOUT PLATFORM
+========================= */
+
+.ax24-about-platform {
+    background: var(--about-light);
+}
+
+.ax24-about-platform-visual {
+    position: relative;
+    width: 100%;
+    padding: 0 25px 25px 0;
+}
+
+.ax24-about-platform-image {
+    display: block;
+    position: relative;
+    z-index: 1;
+    width: 100% !important;
+    max-width: none !important;
+    height: 460px !important;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 12px;
+    box-shadow: 0 15px 45px rgba(16,35,63,.1);
+}
+
+.ax24-about-platform-decoration {
+    position: absolute;
+    left: -14px;
+    bottom: 0;
+    width: 70%;
+    height: 75%;
+    border: 3px solid var(--about-gold);
+    border-radius: 12px;
+}
+
+.ax24-about-platform-content h2 {
+    margin: 12px 0 20px;
+    font-size: clamp(27px, 3vw, 38px);
+}
+
+.ax24-about-check-list {
+    padding: 0;
+    margin: 24px 0;
+    list-style: none;
+}
+
+    .ax24-about-check-list li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        margin-bottom: 15px;
+        color: var(--about-text);
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .ax24-about-check-list i {
+        margin-top: 4px;
+        color: #a77b34;
+    }
+
+/* =========================
+   MISSION AND VISION
+========================= */
+
+.ax24-about-purpose {
+    background: #fff;
+}
+
+.ax24-about-purpose-card {
+    height: 100%;
+    padding: 35px 30px;
+    border: 1px solid var(--about-border);
+    border-radius: 12px;
+    background: #fff;
+    transition: all .3s ease;
+}
+
+    .ax24-about-purpose-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 15px 40px rgba(16,35,63,.08);
+    }
+
+.ax24-about-purpose-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    background: var(--about-navy);
+    color: var(--about-gold);
+    font-size: 23px;
+}
+
+.ax24-about-purpose-card h3 {
+    margin-bottom: 13px;
+    font-size: 20px;
+}
+
+/* =========================
+   VALUES
+========================= */
+
+.ax24-about-values {
+    background: #f1f5f9;
+}
+
+.ax24-about-value-card {
+    height: 100%;
+    padding: 27px 22px;
+    border: 1px solid #e3eaf1;
+    border-radius: 11px;
+    background: #fff;
+    transition: all .3s ease;
+}
+
+    .ax24-about-value-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 35px rgba(16,35,63,.08);
+    }
+
+.ax24-about-value-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 49px;
+    height: 49px;
+    margin-bottom: 17px;
+    border-radius: 10px;
+    background: var(--about-blue-light);
+    color: var(--about-blue);
+    font-size: 20px;
+}
+
+.ax24-about-value-card h3 {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.ax24-about-value-card p {
+    margin-bottom: 0;
+    font-size: 11px;
+}
+
+/* =========================
+   LEGAL SUPPORT
+========================= */
+
+.ax24-about-support {
+    background: #fff;
+}
+
+.ax24-about-support-box {
+    padding: 45px;
+    border-radius: 14px;
+    background: var(--about-blue-light);
+}
+
+    .ax24-about-support-box h2 {
+        margin: 12px 0 17px;
+        font-size: 31px;
+    }
+
+.ax24-about-support-list {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 13px;
+    margin-top: 25px;
+}
+
+.ax24-about-support-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px;
+    border: 1px solid #dce7f1;
+    border-radius: 7px;
+    background: #fff;
+    color: var(--about-navy);
+    font-size: 11px;
+    font-weight: 600;
+}
+
+    .ax24-about-support-item i {
+        color: #a77b34;
+    }
+
+/* =========================
+   LOCATION
+========================= */
+
+.ax24-about-location {
+    background: var(--about-light);
+}
+
+.ax24-about-location-card {
+    padding: 40px;
+    border: 1px solid var(--about-border);
+    border-radius: 13px;
+    background: #fff;
+    box-shadow: 0 12px 35px rgba(16,35,63,.06);
+}
+
+    .ax24-about-location-card h2 {
+        margin: 12px 0 18px;
+        font-size: 30px;
+    }
+
+.ax24-about-location-highlight {
+    padding: 25px;
+    border-left: 4px solid var(--about-gold);
+    border-radius: 9px;
+    background: var(--about-blue-light);
+}
+
+    .ax24-about-location-highlight h3 {
+        font-size: 19px;
+    }
+
+/* =========================
+   CTA
+========================= */
+
+.ax24-about-cta {
+    position: relative;
+    padding: 80px 0;
+    overflow: hidden;
+    background: linear-gradient(120deg,#0b1c32,#173c62);
+    text-align: center;
+}
+
+.ax24-about-cta-content {
+    position: relative;
+    z-index: 1;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.ax24-about-cta h2 {
+    margin: 14px 0 18px;
+    color: #fff;
+    font-size: clamp(29px,4vw,43px);
+}
+
+.ax24-about-cta p {
+    color: rgba(255,255,255,.75);
+}
+
+.ax24-about-cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 13px;
+    margin-top: 28px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:991px) {
+    .ax24-about-section {
+        padding: 70px 0;
+    }
+
+    .ax24-about-hero {
+        padding: 75px 0;
+        text-align: center;
+    }
+
+        .ax24-about-hero h1,
+        .ax24-about-hero p {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+    .ax24-about-hero-actions {
+        justify-content: center;
+    }
+
+    .ax24-about-hero-visual {
+        max-width: 400px;
+        margin-top: 35px;
+    }
+
+    .ax24-about-platform-visual {
+        max-width: 650px;
+        margin: 0 auto 35px;
+    }
+}
+
+@media(max-width:767px) {
+    .ax24-about-section {
+        padding: 58px 0;
+    }
+
+    .ax24-about-hero {
+        padding: 60px 0;
+    }
+
+        .ax24-about-hero h1 {
+            font-size: 37px;
+        }
+
+    .ax24-about-hero-image-wrap {
+        height: 360px;
+    }
+
+    .ax24-about-intro-card {
+        padding: 27px 22px;
+    }
+
+        .ax24-about-intro-card h2 {
+            font-size: 24px;
+        }
+
+    .ax24-about-platform-image {
+        height: 350px !important;
+    }
+
+    .ax24-about-support-box {
+        padding: 28px 22px;
+    }
+
+    .ax24-about-location-card {
+        padding: 27px 22px;
+    }
+}
+
+@media(max-width:575px) {
+    .ax24-about-container {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .ax24-about-hero h1 {
+        font-size: 32px;
+    }
+
+    .ax24-about-hero-image-wrap {
+        height: 310px;
+        border-radius: 135px 135px 14px 14px;
+    }
+
+    .ax24-about-hero-actions {
+        flex-direction: column;
+    }
+
+        .ax24-about-hero-actions a {
+            width: 100%;
+        }
+
+    .ax24-about-platform-image {
+        height: 300px !important;
+    }
+
+    .ax24-about-support-list {
+        grid-template-columns: 1fr;
+    }
+
+    .ax24-about-cta-actions {
+        flex-direction: column;
+    }
+
+        .ax24-about-cta-actions a {
+            width: 100%;
+        }
+}

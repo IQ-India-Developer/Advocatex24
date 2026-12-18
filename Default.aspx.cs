@@ -40,7 +40,7 @@ namespace Advocate24
                             ConfigurationManager.AppSettings["DefaultArea"];
 
                         Utility._GetMainContentText(
-                            "33",
+                            "596",
                             _LiteralContent,
                             null,
                             null
@@ -62,18 +62,6 @@ namespace Advocate24
                         city = Utility._GetCityNameCamlecase(cityFromUrl);
                     }
 
-                    // ==========================================
-                    // CASE 3: GET AREA FROM WIDGET URL
-                    // ==========================================
-                    //
-                    // Example:
-                    // Practice-Area-in-Agra-Achnera
-                    //
-                    // afterIn = Agra-Achnera
-                    // citySlug = agra
-                    // remaining = -Achnera
-                    // area = Achnera
-                    // ==========================================
                     if (widget.Contains("-in-") &&
                         !string.IsNullOrEmpty(city))
                     {
@@ -102,23 +90,7 @@ namespace Advocate24
                         }
                     }
 
-                    // ==========================================
-                    // SESSION UPDATE
-                    // ==========================================
-                    //
-                    // City URL:
-                    // /Agra/Practice-Area-in-Agra
-                    //
-                    // => City = Agra
-                    // => Area = ""
-                    //
-                    // Area URL:
-                    // /Agra/Practice-Area-in-Agra-Achnera
-                    //
-                    // => City = Agra
-                    // => Area = Achnera
-                    // ==========================================
-
+                   
                     if (!string.IsNullOrEmpty(city))
                     {
                         Session["City"] = city;

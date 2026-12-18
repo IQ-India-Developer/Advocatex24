@@ -1,16 +1,4 @@
-﻿/*=========================================================
-    LEGALX24 PREMIUM SAAS THEME
-    ALLPAGE.CSS - PART 1A
-    HERO SECTION
-    (Class names unchanged)
-=========================================================*/
-
-
-/*=========================================================
-    HERO SECTION
-=========================================================*/
-
-.hero-criminal {
+﻿.hero-criminal {
     position: relative;
     overflow: hidden;
     background: linear-gradient(rgba(7,21,44,.88),rgba(15,23,42,.82)), url('image/criminal-law.jpg');
@@ -52,12 +40,13 @@
 
 
 /*=========================================================
-    HERO BADGE
+    HERO BADGE (centered)
 =========================================================*/
 
 .hero-badge {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 10px;
     padding: 12px 24px;
     border-radius: 50px;
@@ -78,7 +67,7 @@
 
 
 /*=========================================================
-    HERO TITLE
+    HERO TITLE (always centered)
 =========================================================*/
 
 .hero-criminal h1 {
@@ -86,9 +75,10 @@
     font-weight: 800;
     line-height: 1.15;
     color: #ffffff;
-    margin: 28px 0 25px;
+    margin: 28px auto 30px; /* auto = keeps heading centered */
     letter-spacing: -1px;
     max-width: 900px;
+    text-align: center;
 }
 
     .hero-criminal h1 span {
@@ -97,21 +87,35 @@
 
 
 /*=========================================================
-    HERO DESCRIPTION
+    HERO DESCRIPTION (full width, justified, side gap)
 =========================================================*/
 
 .hero-desc {
-    max-width: 760px;
+    width: 100%;
+    max-width: 100%; /* uses full container width */
+    margin: 0 auto 35px;
+    padding: 0 40px; /* minimum gap on left & right */
     font-size: 18px;
-    line-height: 2;
+    line-height: 1.9;
     color: rgba(255,255,255,.92);
-    margin-bottom: 35px;
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
 }
 
 
 /*=========================================================
     HERO BUTTONS
 =========================================================*/
+
+.hero-btns {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
 
 .hero-criminal .btn {
     height: 58px;
@@ -120,6 +124,10 @@
     font-weight: 600;
     transition: .35s;
     padding: 0 32px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 !important; /* gap handles spacing (overrides me-3) */
 }
 
     .hero-criminal .btn:hover {
@@ -173,7 +181,6 @@
     }
 
 @keyframes heroFloat {
-
     0% {
         transform: translateY(0);
     }
@@ -189,48 +196,7 @@
 
 
 /*=========================================================
-    HERO STATS
-=========================================================*/
-
-.hero-stats {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    margin-top: 40px;
-}
-
-.hero-stat {
-    min-width: 170px;
-    padding: 22px;
-    border-radius: 20px;
-    background: rgba(255,255,255,.10);
-    backdrop-filter: blur(18px);
-    border: 1px solid rgba(255,255,255,.15);
-    text-align: center;
-    transition: .35s;
-}
-
-    .hero-stat:hover {
-        transform: translateY(-5px);
-        background: rgba(255,255,255,.18);
-    }
-
-    .hero-stat h3 {
-        color: #C9A227;
-        font-size: 34px;
-        font-weight: 800;
-        margin-bottom: 8px;
-    }
-
-    .hero-stat p {
-        color: #ffffff;
-        margin: 0;
-        font-size: 14px;
-    }
-
-
-/*=========================================================
-    MOBILE
+    TABLET
 =========================================================*/
 
 @media(max-width:991px) {
@@ -245,13 +211,15 @@
         }
 
     .hero-desc {
-        margin: auto auto 35px;
-    }
-
-    .hero-stats {
-        justify-content: center;
+        padding: 0 20px;
+        font-size: 17px;
     }
 }
+
+
+/*=========================================================
+    MOBILE
+=========================================================*/
 
 @media(max-width:768px) {
 
@@ -265,14 +233,12 @@
 
     .hero-desc {
         font-size: 16px;
+        line-height: 1.8;
+        padding: 0 10px;
+        text-align: left; /* justified text looks gappy on narrow screens */
     }
 
     .hero-criminal .btn {
-        width: 100%;
-        margin-bottom: 15px;
-    }
-
-    .hero-stat {
         width: 100%;
     }
 
@@ -284,14 +250,6 @@
         width: 100%;
     }
 }
-
-/*=========================================================
-    LEGALX24 PREMIUM SAAS THEME
-    ALLPAGE.CSS - PART 1B
-    SERVICES + CONTENT
-    (Class names unchanged)
-=========================================================*/
-
 
 /*=========================================================
     CRIMINAL SERVICES SECTION
@@ -332,12 +290,14 @@
 
 
 /*=========================================================
-    SECTION TAG
+    SECTION TAG (centered)
 =========================================================*/
 
 .section-tag {
-    display: inline-flex;
+    display: flex;
+    width: fit-content;
     align-items: center;
+    justify-content: center;
     gap: 10px;
     padding: 10px 22px;
     background: #EEF4FF;
@@ -347,12 +307,12 @@
     font-weight: 700;
     letter-spacing: 1.5px;
     text-transform: uppercase;
-    margin-bottom: 20px;
+    margin: 0 auto 20px; /* auto = centered */
 }
 
 
 /*=========================================================
-    SECTION TITLE
+    SECTION TITLE (always centered)
 =========================================================*/
 
 .criminal-services-section h2 {
@@ -360,19 +320,28 @@
     font-weight: 800;
     line-height: 1.2;
     color: #0F172A;
-    margin-bottom: 22px;
+    margin: 0 auto 22px;
+    max-width: 900px;
+    text-align: center;
 }
 
 
 /*=========================================================
-    INTRO TEXT
+    INTRO TEXT (full width, justified, side gap)
 =========================================================*/
 
 .section-intro {
+    width: 100%;
+    max-width: 100%; /* uses full container width */
+    margin: 0 auto 10px;
+    padding: 0 40px; /* minimum gap on left & right */
     font-size: 17px;
-    line-height: 2;
+    line-height: 1.95;
     color: #64748B;
-    max-width: 780px;
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
 }
 
 
@@ -463,8 +432,10 @@
 
     .service-box p {
         color: #64748B;
-        line-height: 2;
+        line-height: 1.9;
         margin-bottom: 0;
+        text-align: justify;
+        text-justify: inter-word;
     }
 
 
@@ -499,8 +470,12 @@
     .content-box p {
         color: #64748B;
         font-size: 17px;
-        line-height: 2;
+        line-height: 1.95;
         margin-bottom: 22px;
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
 
         .content-box p:last-child {
@@ -545,7 +520,7 @@
 
 
 /*=========================================================
-    RESPONSIVE
+    TABLET
 =========================================================*/
 
 @media(max-width:991px) {
@@ -554,15 +529,31 @@
         font-size: 40px;
     }
 
+    .section-intro {
+        padding: 0 20px;
+        font-size: 16px;
+    }
+
     .content-box {
         padding: 40px;
     }
 }
 
+
+/*=========================================================
+    MOBILE
+=========================================================*/
+
 @media(max-width:768px) {
 
     .criminal-services-section h2 {
         font-size: 32px;
+    }
+
+    .section-intro {
+        padding: 0 10px;
+        line-height: 1.8;
+        text-align: left; /* justified text looks gappy on small screens */
     }
 
     .service-box {
@@ -579,6 +570,10 @@
             font-size: 24px;
         }
 
+        .service-box p {
+            text-align: left;
+        }
+
     .content-box {
         padding: 28px;
     }
@@ -589,6 +584,7 @@
 
         .content-box p {
             font-size: 16px;
+            text-align: left;
         }
 }
 /*=========================================================
@@ -634,6 +630,38 @@
     .criminal-case-types .container {
         position: relative;
         z-index: 2;
+    }
+
+
+    /*=========================================================
+    SECTION HEADING (always centered)
+=========================================================*/
+
+    .criminal-case-types h2 {
+        font-size: 48px;
+        font-weight: 800;
+        line-height: 1.2;
+        color: #0F172A;
+        margin: 0 auto 22px;
+        max-width: 900px;
+        text-align: center;
+    }
+
+    .criminal-case-types .section-tag {
+        display: flex;
+        width: fit-content;
+        margin: 0 auto 20px;
+    }
+
+    .criminal-case-types .section-intro {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto 10px;
+        padding: 0 40px; /* minimum gap on left & right */
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
 
 
@@ -725,8 +753,10 @@
     .case-card p {
         color: #64748B;
         font-size: 16px;
-        line-height: 2;
+        line-height: 1.9;
         margin-bottom: 0;
+        text-align: justify;
+        text-justify: inter-word;
     }
 
 
@@ -800,18 +830,23 @@
         color: #0F172A;
         line-height: 1.3;
         margin-bottom: 26px;
+        text-align: center; /* heading stays centered */
     }
 
 
     /*=========================================================
-    SEO TEXT
+    SEO TEXT (full width, justified)
 =========================================================*/
 
     .seo-content-box p {
         color: #64748B;
         font-size: 17px;
-        line-height: 2;
+        line-height: 1.95;
         margin-bottom: 22px;
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
 
         .seo-content-box p:last-child {
@@ -856,10 +891,19 @@
 
 
 /*=========================================================
-    RESPONSIVE
+    TABLET
 =========================================================*/
 
 @media(max-width:991px) {
+
+    .criminal-case-types h2 {
+        font-size: 40px;
+    }
+
+    .criminal-case-types .section-intro {
+        padding: 0 20px;
+        font-size: 16px;
+    }
 
     .seo-content-box {
         padding: 40px;
@@ -870,7 +914,22 @@
         }
 }
 
+
+/*=========================================================
+    MOBILE
+=========================================================*/
+
 @media(max-width:768px) {
+
+    .criminal-case-types h2 {
+        font-size: 32px;
+    }
+
+    .criminal-case-types .section-intro {
+        padding: 0 10px;
+        line-height: 1.8;
+        text-align: left; /* justified text looks gappy on small screens */
+    }
 
     .case-card {
         padding: 28px;
@@ -886,6 +945,10 @@
             font-size: 28px;
         }
 
+        .case-card p {
+            text-align: left;
+        }
+
     .seo-content-box {
         padding: 28px;
     }
@@ -896,9 +959,9 @@
 
         .seo-content-box p {
             font-size: 16px;
+            text-align: left;
         }
 }
-
 /*=========================================================
     LEGALX24 PREMIUM SAAS THEME
     ALLPAGE.CSS - PART 2A
@@ -946,6 +1009,38 @@
     }
 
 
+    /*=========================================================
+    SECTION HEADING (always centered)
+=========================================================*/
+
+    .criminal-procedure-section .section-tag {
+        display: flex;
+        width: fit-content;
+        margin: 0 auto 20px;
+    }
+
+    .criminal-procedure-section h2 {
+        font-size: 48px;
+        font-weight: 800;
+        line-height: 1.2;
+        color: #0F172A;
+        margin: 0 auto 22px;
+        max-width: 900px;
+        text-align: center;
+    }
+
+    .criminal-procedure-section .section-intro {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto 60px;
+        padding: 0 40px; /* minimum gap on left & right */
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
+    }
+
+
 /*=========================================================
     PROCEDURE TIMELINE
 =========================================================*/
@@ -959,12 +1054,12 @@
     .procedure-timeline::before {
         content: "";
         position: absolute;
-        left: 42px;
+        left: 40px; /* centered behind the 84px step number */
         top: 0;
         width: 4px;
         height: 100%;
         border-radius: 30px;
-        background: linear-gradient( to bottom, #2563EB, #1E3A8A, #C9A227 );
+        background: linear-gradient(to bottom, #2563EB, #1E3A8A, #C9A227);
         box-shadow: 0 0 20px rgba(37,99,235,.15);
     }
 
@@ -998,7 +1093,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient( 135deg, #2563EB, #1E3A8A );
+    background: linear-gradient(135deg, #2563EB, #1E3A8A);
     color: #ffffff;
     font-size: 26px;
     font-weight: 800;
@@ -1034,7 +1129,7 @@
         top: 0;
         width: 100%;
         height: 5px;
-        background: linear-gradient( 90deg, #2563EB, #C9A227 );
+        background: linear-gradient(90deg, #2563EB, #C9A227);
         transform: scaleX(0);
         transition: .35s;
     }
@@ -1069,14 +1164,18 @@
 
 
     /*=========================================================
-    STEP TEXT
+    STEP TEXT (justified)
 =========================================================*/
 
     .step-content p {
         color: #64748B;
         font-size: 16px;
-        line-height: 2;
+        line-height: 1.95;
         margin-bottom: 16px;
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
 
         .step-content p:last-child {
@@ -1106,7 +1205,7 @@
         top: 0;
         width: 6px;
         height: 100%;
-        background: linear-gradient( #2563EB, #1E3A8A, #C9A227 );
+        background: linear-gradient(#2563EB, #1E3A8A, #C9A227);
     }
 
     .procedure-summary h3 {
@@ -1115,13 +1214,18 @@
         color: #0F172A;
         margin-bottom: 24px;
         line-height: 1.3;
+        text-align: center; /* heading stays centered */
     }
 
     .procedure-summary p {
         color: #64748B;
         font-size: 17px;
-        line-height: 2;
+        line-height: 1.95;
         margin-bottom: 20px;
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
 
         .procedure-summary p:last-child {
@@ -1130,10 +1234,19 @@
 
 
 /*=========================================================
-    RESPONSIVE
+    TABLET
 =========================================================*/
 
 @media(max-width:991px) {
+
+    .criminal-procedure-section h2 {
+        font-size: 40px;
+    }
+
+    .criminal-procedure-section .section-intro {
+        padding: 0 20px;
+        font-size: 16px;
+    }
 
     .procedure-summary {
         padding: 40px;
@@ -1144,10 +1257,29 @@
         }
 }
 
+
+/*=========================================================
+    MOBILE
+=========================================================*/
+
 @media(max-width:768px) {
 
+    .criminal-procedure-section {
+        padding: 80px 0;
+    }
+
+        .criminal-procedure-section h2 {
+            font-size: 32px;
+        }
+
+        .criminal-procedure-section .section-intro {
+            padding: 0 10px;
+            line-height: 1.8;
+            text-align: left; /* justified text looks gappy on small screens */
+        }
+
     .procedure-timeline::before {
-        left: 26px;
+        left: 25px; /* centered behind the 54px step number */
     }
 
     .procedure-step {
@@ -1169,6 +1301,10 @@
             font-size: 24px;
         }
 
+        .step-content p {
+            text-align: left;
+        }
+
     .procedure-summary {
         padding: 28px;
     }
@@ -1179,6 +1315,7 @@
 
         .procedure-summary p {
             font-size: 16px;
+            text-align: left;
         }
 }
 /*=========================================================
@@ -1188,6 +1325,10 @@
     (Class names unchanged)
 =========================================================*/
 
+
+/*=========================================================
+    RIGHTS PROTECTION SECTION
+=========================================================*/
 
 /*=========================================================
     RIGHTS PROTECTION SECTION
@@ -1224,6 +1365,45 @@
     .rights-protection-section .container {
         position: relative;
         z-index: 2;
+    }
+
+
+    /*=========================================================
+    SECTION HEADING (always centered)
+    Shared by both sections on this page
+=========================================================*/
+
+    .rights-protection-section .section-tag,
+    .why-choose-section .section-tag {
+        display: flex;
+        width: fit-content;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin: 0 auto 20px;
+    }
+
+    .rights-protection-section h2,
+    .why-choose-section h2 {
+        font-size: 48px;
+        font-weight: 800;
+        line-height: 1.2;
+        color: #0F172A;
+        margin: 0 auto 22px;
+        max-width: 900px;
+        text-align: center;
+    }
+
+    .rights-protection-section .section-intro,
+    .why-choose-section .section-intro {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto 10px;
+        padding: 0 40px; /* minimum gap on left & right */
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
 
 
@@ -1279,8 +1459,10 @@
 
     .rights-card p {
         color: #64748B;
-        line-height: 2;
+        line-height: 1.9;
         margin: 0;
+        text-align: justify;
+        text-justify: inter-word;
     }
 
 
@@ -1301,14 +1483,23 @@
         font-weight: 800;
         color: #0F172A;
         margin-bottom: 24px;
+        text-align: center; /* heading stays centered */
     }
 
     .rights-content p {
         color: #64748B;
-        line-height: 2;
+        line-height: 1.95;
         font-size: 17px;
         margin-bottom: 20px;
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
+
+        .rights-content p:last-child {
+            margin-bottom: 0;
+        }
 
 
 /*=========================================================
@@ -1316,8 +1507,15 @@
 =========================================================*/
 
 .why-choose-section {
+    position: relative;
+    overflow: hidden;
     background: linear-gradient(180deg,#ffffff,#F8FAFC);
 }
+
+    .why-choose-section .container {
+        position: relative;
+        z-index: 2;
+    }
 
 
 /*=========================================================
@@ -1372,8 +1570,10 @@
 
     .feature-card p {
         color: #64748B;
-        line-height: 2;
+        line-height: 1.9;
         margin: 0;
+        text-align: justify;
+        text-justify: inter-word;
     }
 
 
@@ -1394,13 +1594,23 @@
         font-weight: 800;
         color: #0F172A;
         margin-bottom: 24px;
+        text-align: center; /* heading stays centered */
     }
 
     .content-block p {
         color: #64748B;
-        line-height: 2;
+        line-height: 1.95;
         font-size: 17px;
+        margin-bottom: 20px;
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
+
+        .content-block p:last-child {
+            margin-bottom: 0;
+        }
 
 
 /*=========================================================
@@ -1418,7 +1628,7 @@
         padding-left: 38px;
         margin-bottom: 18px;
         color: #475569;
-        line-height: 2;
+        line-height: 1.9;
     }
 
         .advantage-list li::before {
@@ -1448,7 +1658,7 @@
     overflow: hidden;
     border-radius: 32px;
     padding: 55px;
-    background: linear-gradient( 135deg, #07152C, #12346B, #2563EB );
+    background: linear-gradient(135deg, #07152C, #12346B, #2563EB);
     color: #ffffff;
     box-shadow: 0 35px 80px rgba(15,23,42,.18);
 }
@@ -1474,13 +1684,18 @@
         font-weight: 800;
         margin-bottom: 18px;
         color: #ffffff;
+        text-align: center; /* heading stays centered */
     }
 
     .consultation-banner p {
         color: rgba(255,255,255,.92);
-        line-height: 2;
+        line-height: 1.95;
         font-size: 17px;
         margin-bottom: 30px;
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
 
     .consultation-banner .btn {
@@ -1489,6 +1704,9 @@
         border-radius: 16px;
         font-weight: 700;
         transition: .35s;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
     }
 
         .consultation-banner .btn:hover {
@@ -1497,10 +1715,21 @@
 
 
 /*=========================================================
-    RESPONSIVE
+    TABLET
 =========================================================*/
 
 @media(max-width:991px) {
+
+    .rights-protection-section h2,
+    .why-choose-section h2 {
+        font-size: 40px;
+    }
+
+    .rights-protection-section .section-intro,
+    .why-choose-section .section-intro {
+        padding: 0 20px;
+        font-size: 16px;
+    }
 
     .rights-content,
     .content-block,
@@ -1508,17 +1737,49 @@
         padding: 40px;
     }
 
+        .rights-content h3,
+        .content-block h3 {
+            font-size: 32px;
+        }
+
         .consultation-banner h3 {
             font-size: 34px;
         }
 }
 
+
+/*=========================================================
+    MOBILE
+=========================================================*/
+
 @media(max-width:768px) {
+
+    .rights-protection-section h2,
+    .why-choose-section h2 {
+        font-size: 32px;
+    }
+
+    .rights-protection-section .section-intro,
+    .why-choose-section .section-intro {
+        padding: 0 10px;
+        line-height: 1.8;
+        text-align: left; /* justified text looks gappy on small screens */
+    }
 
     .rights-card,
     .feature-card {
         padding: 28px;
     }
+
+        .rights-card h3,
+        .feature-card h3 {
+            font-size: 24px;
+        }
+
+        .rights-card p,
+        .feature-card p {
+            text-align: left;
+        }
 
     .rights-content,
     .content-block,
@@ -1531,12 +1792,23 @@
             font-size: 28px;
         }
 
+        .rights-content p,
+        .content-block p {
+            font-size: 16px;
+            text-align: left;
+        }
+
     .consultation-banner {
         text-align: center;
     }
 
         .consultation-banner h3 {
             font-size: 28px;
+        }
+
+        .consultation-banner p {
+            font-size: 16px;
+            text-align: center;
         }
 
         .consultation-banner .btn {
@@ -1549,7 +1821,6 @@
     FAQ + CONTACT + CONSULTATION
     (Class names unchanged)
 =========================================================*/
-
 
 /*=========================================================
     FAQ SECTION
@@ -1575,6 +1846,45 @@
     .faq-section .container {
         position: relative;
         z-index: 2;
+    }
+
+
+    /*=========================================================
+    SECTION HEADING (always centered)
+    Shared by FAQ and Contact sections
+=========================================================*/
+
+    .faq-section .section-tag,
+    .contact-criminal-lawyer .section-tag {
+        display: flex;
+        width: fit-content;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        margin: 0 auto 20px;
+    }
+
+    .faq-section h2,
+    .contact-criminal-lawyer h2 {
+        font-size: 48px;
+        font-weight: 800;
+        line-height: 1.2;
+        color: #0F172A;
+        margin: 0 auto 22px;
+        max-width: 900px;
+        text-align: center;
+    }
+
+    .faq-section .section-intro,
+    .contact-criminal-lawyer .section-intro {
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto 10px;
+        padding: 0 40px; /* minimum gap on left & right */
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
 
 
@@ -1612,15 +1922,19 @@
     }
 
     .custom-faq .accordion-button:not(.collapsed) {
-        background: linear-gradient( 135deg, #2563EB, #1E3A8A );
+        background: linear-gradient(135deg, #2563EB, #1E3A8A);
         color: #ffffff;
     }
 
 .custom-faq .accordion-body {
     padding: 28px;
     color: #64748B;
-    line-height: 2;
+    line-height: 1.9;
     background: #ffffff;
+    text-align: justify;
+    text-justify: inter-word;
+    hyphens: auto;
+    -webkit-hyphens: auto;
 }
 
 
@@ -1641,13 +1955,23 @@
         font-weight: 800;
         color: #0F172A;
         margin-bottom: 22px;
+        text-align: center; /* heading stays centered */
     }
 
     .faq-content-box p {
         color: #64748B;
-        line-height: 2;
+        line-height: 1.95;
         font-size: 17px;
+        margin-bottom: 20px;
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
+
+        .faq-content-box p:last-child {
+            margin-bottom: 0;
+        }
 
 
 /*=========================================================
@@ -1659,6 +1983,11 @@
     overflow: hidden;
     background: linear-gradient(180deg,#ffffff,#F8FAFC);
 }
+
+    .contact-criminal-lawyer .container {
+        position: relative;
+        z-index: 2;
+    }
 
 
 /*=========================================================
@@ -1687,7 +2016,7 @@
 
 
     /*=========================================================
-    HEADINGS
+    HEADINGS (centered)
 =========================================================*/
 
     .contact-content h3,
@@ -1697,20 +2026,30 @@
         font-weight: 800;
         color: #0F172A;
         margin-bottom: 22px;
+        text-align: center;
     }
 
 
     /*=========================================================
-    PARAGRAPH
+    PARAGRAPH (justified)
 =========================================================*/
 
     .contact-content p,
     .contact-seo-box p {
         color: #64748B;
         font-size: 17px;
-        line-height: 2;
+        line-height: 1.95;
         margin-bottom: 20px;
+        text-align: justify;
+        text-justify: inter-word;
+        hyphens: auto;
+        -webkit-hyphens: auto;
     }
+
+        .contact-content p:last-child,
+        .contact-seo-box p:last-child {
+            margin-bottom: 0;
+        }
 
 
     /*=========================================================
@@ -1728,7 +2067,8 @@
         padding-left: 38px;
         margin-bottom: 16px;
         color: #475569;
-        line-height: 2;
+        line-height: 1.9;
+        text-align: left; /* list items stay left-aligned for the tick icons */
     }
 
         .benefits-box li::before {
@@ -1742,7 +2082,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            background: linear-gradient( 135deg, #2563EB, #1E3A8A );
+            background: linear-gradient(135deg, #2563EB, #1E3A8A);
             color: #ffffff;
             font-size: 12px;
             font-weight: 700;
@@ -1774,12 +2114,15 @@
         font-weight: 800;
         color: #0F172A;
         margin-bottom: 18px;
+        text-align: center; /* heading stays centered */
     }
 
     .consultation-card p {
         color: #64748B;
         line-height: 1.9;
         margin-bottom: 22px;
+        text-align: justify;
+        text-justify: inter-word;
     }
 
 
@@ -1820,6 +2163,9 @@ textarea.form-control {
     border-radius: 16px;
     font-weight: 700;
     transition: .35s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
 }
 
     .consultation-card .btn:hover {
@@ -1832,15 +2178,33 @@ textarea.form-control {
 =========================================================*/
 
 .contact-seo-box {
-    background: linear-gradient( 180deg, #ffffff, #F8FAFC );
+    background: linear-gradient(180deg, #ffffff, #F8FAFC);
 }
 
 
 /*=========================================================
-    MOBILE
+    TABLET
 =========================================================*/
 
 @media(max-width:991px) {
+
+    .faq-section h2,
+    .contact-criminal-lawyer h2 {
+        font-size: 40px;
+    }
+
+    .faq-section .section-intro,
+    .contact-criminal-lawyer .section-intro {
+        padding: 0 20px;
+        font-size: 16px;
+    }
+
+    .faq-content-box,
+    .contact-content,
+    .benefits-box,
+    .contact-seo-box {
+        padding: 38px;
+    }
 
     .consultation-card {
         position: relative;
@@ -1849,7 +2213,24 @@ textarea.form-control {
     }
 }
 
+
+/*=========================================================
+    MOBILE
+=========================================================*/
+
 @media(max-width:768px) {
+
+    .faq-section h2,
+    .contact-criminal-lawyer h2 {
+        font-size: 32px;
+    }
+
+    .faq-section .section-intro,
+    .contact-criminal-lawyer .section-intro {
+        padding: 0 10px;
+        line-height: 1.8;
+        text-align: left; /* justified text looks gappy on small screens */
+    }
 
     .faq-content-box,
     .contact-content,
@@ -1867,6 +2248,14 @@ textarea.form-control {
             font-size: 28px;
         }
 
+        .faq-content-box p,
+        .contact-content p,
+        .contact-seo-box p,
+        .consultation-card p {
+            font-size: 16px;
+            text-align: left;
+        }
+
     .custom-faq .accordion-button {
         padding: 20px;
         font-size: 16px;
@@ -1874,5 +2263,6 @@ textarea.form-control {
 
     .custom-faq .accordion-body {
         padding: 20px;
+        text-align: left;
     }
 }

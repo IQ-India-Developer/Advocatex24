@@ -1,960 +1,467 @@
 ﻿<%@ Page Title="" Language="C#" MasterPageFile="~/Site.Master" AutoEventWireup="true" CodeBehind="Contact.aspx.cs" Inherits="Advocate24.Contact" %>
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
+    <meta name="description" content="Contact AdvocateX24 for legal information, advocate enquiries and assistance across India. Share your legal query with our team and take the next step towards understanding your options." />
+    <meta name="keywords" content="Contact AdvocateX24, Legal Services India, Legal Help India, Advocate Consultation, Find a Lawyer, Online Legal Enquiry, Legal Advice India" />
+    <meta name="robots" content="index, follow" />
+
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-  <section class="contact-hero">
+<div class="ax24-contact-page">
 
-    <div class="container">
+    <!-- HERO -->
+    <section class="ax24-contact-hero">
+        <div class="ax24-contact-container">
+            <div class="ax24-contact-breadcrumb">
+                <a href="Default.aspx">Home</a> / Contact Us
+            </div>
+            <h1>Let's Talk About Your Legal Needs</h1>
+            <p>
+                Sometimes, the hardest part of dealing with a legal issue is knowing
+                where to begin. Whether you need information about a legal matter,
+                want to explore your options or simply have a question about our
+                services, AdvocateX24 is here to help you take that first step.
+            </p>
+        </div>
+    </section>
 
-        <div class="row align-items-center">
+    <!-- INTRODUCTION -->
+    <section class="ax24-contact-intro">
+        <div class="ax24-contact-container">
+            <div class="ax24-contact-intro-grid">
+                <div>
+                    <span class="ax24-contact-eyebrow">We Are Listening</span>
+                    <h2>Every Legal Concern Deserves To Be Heard</h2>
+                    <p>
+                        Legal problems do not always arrive with a warning. A property
+                        disagreement, a family concern, a business decision or an
+                        unexpected legal notice can leave anyone feeling uncertain
+                        about what to do next. In such moments, clear information and
+                        the right direction can make a real difference.
+                    </p>
+                    <p>
+                        At AdvocateX24, we believe that reaching out for legal
+                        information should feel simple and approachable. You should
+                        be able to explain your concern in your own words, ask
+                        questions and understand the possible next steps without
+                        feeling overwhelmed by complicated legal language.
+                    </p>
+                    <p>
+                        Use this page to share your enquiry with us. Tell us what
+                        kind of assistance you are looking for, and provide the
+                        details that will help our team understand your request.
+                        We will review your message and respond using the contact
+                        information you provide.
+                    </p>
+                    <div class="ax24-contact-points">
+                        <div class="ax24-contact-point">
+                            <strong>Clear Communication</strong>
+                            <span>Share your concern in simple, everyday language.</span>
+                        </div>
+                        <div class="ax24-contact-point">
+                            <strong>Relevant Enquiries</strong>
+                            <span>Choose a legal category to help us understand your needs.</span>
+                        </div>
+                        <div class="ax24-contact-point">
+                            <strong>Convenient Contact</strong>
+                            <span>Send your enquiry online whenever it suits you.</span>
+                        </div>
+                        <div class="ax24-contact-point">
+                            <strong>A Helpful First Step</strong>
+                            <span>Start by explaining what kind of guidance you need.</span>
+                        </div>
+                    </div>
+                </div>
 
-            <div class="col-lg-7">
+                <div class="ax24-contact-intro-image">
+                    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1000&q=85"
+                         alt="Professional discussion and client communication"
+                         loading="lazy" />
+                </div>
+            </div>
+        </div>
+    </section>
 
-                <span class="hero-tag">
-
-                    Contact _#SName#_
-
-                </span>
-
-                <h1>
-
-                    Get Professional Legal Assistance Today
-
-                </h1>
-
+    <!-- CONTACT FORM AND DETAILS -->
+    <section class="ax24-contact-main" id="contact-form">
+        <div class="ax24-contact-container">
+            <div class="ax24-contact-heading">
+                <span class="ax24-contact-eyebrow">Contact Our Team</span>
+                <h2>Tell Us How We Can Help</h2>
                 <p>
-
-                    Whether you need legal advice, court representation, documentation, dispute resolution, or business legal services, our team is here to help. Contact _#SName#_ today and connect with experienced legal professionals across India.
-
+                    Complete the form below with your contact details and a short
+                    explanation of your enquiry. Please provide accurate information
+                    so that we can get back to you.
                 </p>
+            </div>
 
-                <div class="hero-btns mt-4">
+            <div class="ax24-contact-grid">
 
-                    <a href="tel:+919555580458" class="btn btn-warning btn-lg">
+                <div class="ax24-contact-info">
+                    <h3>We Would Love To Hear From You</h3>
+                    <p>
+                        Have a question about a legal service or need help identifying
+                        the right practice area? Send us a message. You can also use
+                        the contact details below to reach our team.
+                    </p>
 
-                        <i class="fas fa-phone-alt me-2"></i>
+                    <div class="ax24-contact-info-item">
+                        <div class="ax24-contact-icon">✉</div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <a href="mailto:info@advocatex24.com">info@advocatex24.com</a>
+                        </div>
+                    </div>
 
-                        Call Now
+                    <div class="ax24-contact-info-item">
+                        <div class="ax24-contact-icon">☎</div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>Replace this with your official contact number.</p>
+                        </div>
+                    </div>
 
-                    </a>
+                    <div class="ax24-contact-info-item">
+                        <div class="ax24-contact-icon">⌖</div>
+                        <div>
+                            <h4>Our Service Area</h4>
+                            <p>Legal information and enquiries across India.</p>
+                        </div>
+                    </div>
 
-                    <a href="https://wa.me/919555580458"
-                        target="_blank"
-                        class="btn btn-success btn-lg ms-3">
+                    <div class="ax24-contact-info-item">
+                        <div class="ax24-contact-icon">◷</div>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Monday to Saturday<br />Add your confirmed business hours.</p>
+                        </div>
+                    </div>
 
-                        <i class="fab fa-whatsapp me-2"></i>
+                    <div class="ax24-contact-disclaimer">
+                        Please avoid sharing highly confidential documents,
+                        passwords, financial details or sensitive personal
+                        information in this initial enquiry form.
+                    </div>
+                </div>
 
-                        WhatsApp
+                <div class="ax24-contact-form-box">
+                    <h3>Submit Your Enquiry</h3>
+                    <p>
+                        Fields marked with an asterisk (*) are required. Our team
+                        will use these details to understand and respond to your enquiry.
+                    </p>
 
-                    </a>
+                    <asp:ValidationSummary ID="vsContact" runat="server"
+                        ValidationGroup="Contact"
+                        CssClass="ax24-contact-status"
+                        ForeColor="Red"
+                        HeaderText="Please correct the following:" />
 
+                    <div class="ax24-contact-form-grid">
+
+                        <div class="ax24-contact-field">
+                            <label for="<%= txtFullName.ClientID %>">Full Name *</label>
+                            <asp:TextBox ID="txtFullName" runat="server"
+                                MaxLength="150" placeholder="Enter your full name" />
+                            <asp:RequiredFieldValidator ID="rfvName" runat="server"
+                                ControlToValidate="txtFullName" ValidationGroup="Contact"
+                                ErrorMessage="Please enter your full name."
+                                Display="None" />
+                        </div>
+
+                        <div class="ax24-contact-field">
+                            <label for="<%= txtEmail.ClientID %>">Email Address *</label>
+                            <asp:TextBox ID="txtEmail" runat="server"
+                                TextMode="Email" MaxLength="150"
+                                placeholder="name@example.com" />
+                            <asp:RequiredFieldValidator ID="rfvEmail" runat="server"
+                                ControlToValidate="txtEmail" ValidationGroup="Contact"
+                                ErrorMessage="Please enter your email address."
+                                Display="None" />
+                            <asp:RegularExpressionValidator ID="revEmail" runat="server"
+                                ControlToValidate="txtEmail" ValidationGroup="Contact"
+                                ValidationExpression="^[^@\s]+@[^@\s]+\.[^@\s]+$"
+                                ErrorMessage="Please enter a valid email address."
+                                Display="None" />
+                        </div>
+
+                        <div class="ax24-contact-field">
+                            <label for="<%= txtPhone.ClientID %>">Phone Number *</label>
+                            <asp:TextBox ID="txtPhone" runat="server"
+                                MaxLength="20" placeholder="Enter your phone number" />
+                            <asp:RequiredFieldValidator ID="rfvPhone" runat="server"
+                                ControlToValidate="txtPhone" ValidationGroup="Contact"
+                                ErrorMessage="Please enter your phone number."
+                                Display="None" />
+                        </div>
+
+                        <div class="ax24-contact-field">
+                            <label for="<%= ddlEnquiryType.ClientID %>">Legal Enquiry Type *</label>
+                            <asp:DropDownList ID="ddlEnquiryType" runat="server">
+                                <asp:ListItem Text="Select a legal category" Value="" />
+                                <asp:ListItem Text="Criminal Law" Value="Criminal Law" />
+                                <asp:ListItem Text="Civil Law" Value="Civil Law" />
+                                <asp:ListItem Text="Family and Matrimonial Law" Value="Family and Matrimonial Law" />
+                                <asp:ListItem Text="Property and Real Estate Law" Value="Property and Real Estate Law" />
+                                <asp:ListItem Text="Corporate and Business Law" Value="Corporate and Business Law" />
+                                <asp:ListItem Text="Consumer Protection" Value="Consumer Protection" />
+                                <asp:ListItem Text="Employment and Labour Law" Value="Employment and Labour Law" />
+                                <asp:ListItem Text="Cyber Crime and IT Law" Value="Cyber Crime and IT Law" />
+                                <asp:ListItem Text="Documentation and Agreements" Value="Documentation and Agreements" />
+                                <asp:ListItem Text="Other Legal Enquiry" Value="Other Legal Enquiry" />
+                            </asp:DropDownList>
+                            <asp:RequiredFieldValidator ID="rfvType" runat="server"
+                                ControlToValidate="ddlEnquiryType" InitialValue=""
+                                ValidationGroup="Contact"
+                                ErrorMessage="Please select an enquiry category."
+                                Display="None" />
+                        </div>
+                        <div class="ax24-contact-field">
+                            <label for="<%= txtCompany.ClientID %>">Company Name (Optional)</label>
+                            <asp:TextBox ID="txtCompany" runat="server"
+                                MaxLength="200"
+                                placeholder="Enter company name" />
+                        </div>
+                        <div class="ax24-contact-field">
+                            <label for="<%= ddlBudget.ClientID %>">Estimated Budget (Optional)</label>
+                            <asp:DropDownList ID="ddlBudget" runat="server">
+                                <asp:ListItem Text="Select Budget" Value="" />
+                                <asp:ListItem Text="Below ₹10,000" Value="Below ₹10,000" />
+                                <asp:ListItem Text="₹10,000 - ₹25,000" Value="₹10,000 - ₹25,000" />
+                                <asp:ListItem Text="₹25,000 - ₹50,000" Value="₹25,000 - ₹50,000" />
+                                <asp:ListItem Text="₹50,000 - ₹1,00,000" Value="₹50,000 - ₹1,00,000" />
+                                <asp:ListItem Text="Above ₹1,00,000" Value="Above ₹1,00,000" />
+                                <asp:ListItem Text="Not Decided" Value="Not Decided" />
+                            </asp:DropDownList>
+                        </div>
+                        <div class="ax24-contact-field full">
+                            <label for="<%= txtSubject.ClientID %>">Subject</label>
+                            <asp:TextBox ID="txtSubject" runat="server"
+                                MaxLength="200" placeholder="Brief subject of your enquiry" />
+                        </div>
+
+                        <div class="ax24-contact-field full">
+                            <label for="<%= txtMessage.ClientID %>">How Can We Help You? *</label>
+                            <asp:TextBox ID="txtMessage" runat="server"
+                                TextMode="MultiLine" MaxLength="5000"
+                                placeholder="Please explain your question or concern in your own words..." />
+                            <asp:RequiredFieldValidator ID="rfvMessage" runat="server"
+                                ControlToValidate="txtMessage" ValidationGroup="Contact"
+                                ErrorMessage="Please enter your message."
+                                Display="None" />
+                        </div>
+
+                    </div>
+
+                    <label class="ax24-contact-consent">
+                        <asp:CheckBox ID="chkConsent" runat="server" />
+                        <span>
+                            I confirm that the information provided is accurate and
+                            agree that AdvocateX24 may contact me regarding this enquiry.
+                        </span>
+                    </label>
+
+                    <asp:CustomValidator ID="cvConsent" runat="server"
+                        ValidationGroup="Contact"
+                        ErrorMessage="Please confirm that we may contact you."
+                        Display="None"
+                        OnServerValidate="cvConsent_ServerValidate" />
+
+                    <!-- Honeypot field to discourage automated spam -->
+                    <div style="position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden" aria-hidden="true">
+                        <asp:TextBox ID="txtWebsite" runat="server" TabIndex="-1" autocomplete="off" />
+                    </div>
+
+                    <asp:Button ID="btnSubmit" runat="server"
+                        Text="Submit Enquiry →"
+                        CssClass="ax24-contact-submit"
+                        ValidationGroup="Contact"
+                        OnClick="btnSubmit_Click" />
+
+                    <asp:Label ID="lblMessage" runat="server"
+                        CssClass="ax24-contact-status"
+                        EnableViewState="false" />
                 </div>
 
             </div>
-
-            <div class="col-lg-5">
-
-                <img src="https://_#SName#_.com/img/contact.jpg"
-                    class="img-fluid">
-
-            </div>
-
         </div>
+    </section>
 
-    </div>
-
-</section>
-        <!-- ===================================
-     CONTACT AREA START
-=================================== -->
-
-<section class="contact-section py-5">
-
-    <div class="container">
-
-        <div class="row g-5">
-
-            <!-- Left Side -->
-
-            <div class="col-lg-5">
-
-                <span class="section-tag">
-                    Contact Information
-                </span>
-
-                <h2 class="section-title">
-                    We're Here to Help
-                </h2>
-
-                <p class="section-description">
-
-                    Have questions or need legal assistance? Reach out to _#SName#_ through any of the following channels. Our team will respond as quickly as possible and connect you with the right legal professional.
-
+    <!-- PRACTICE AREAS -->
+    <section class="ax24-contact-areas">
+        <div class="ax24-contact-container">
+            <div class="ax24-contact-heading">
+                <span class="ax24-contact-eyebrow">Areas Of Legal Interest</span>
+                <h2>What Kind Of Legal Assistance Are You Looking For?</h2>
+                <p>
+                    Legal matters can involve different rights, responsibilities
+                    and procedures. Selecting the area closest to your concern
+                    helps us understand the nature of your enquiry.
                 </p>
-
-                <div class="contact-info-box">
-
-                    <div class="contact-item">
-
-                        <div class="contact-icon">
-                            <i class="fas fa-phone-alt"></i>
-                        </div>
-
-                        <div>
-
-                            <h5>Call Us</h5>
-
-                            <a href="tel:+919555580458">
-                                +91 95555 80458
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                    <div class="contact-item">
-
-                        <div class="contact-icon">
-                            <i class="fab fa-whatsapp"></i>
-                        </div>
-
-                        <div>
-
-                            <h5>WhatsApp</h5>
-
-                            <a href="https://wa.me/919555580458" target="_blank">
-
-                                Chat With Us
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                    <div class="contact-item">
-
-                        <div class="contact-icon">
-                            <i class="fas fa-envelope"></i>
-                        </div>
-
-                        <div>
-
-                            <h5>Email</h5>
-
-                            <a href="mailto:info@_#SName#_.com">
-
-                                info@_#SName#_.com
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                    <div class="contact-item">
-
-                        <div class="contact-icon">
-                            <i class="fas fa-map-marker-alt"></i>
-                        </div>
-
-                        <div>
-
-                            <h5>Office</h5>
-
-                            <p>
-
-                                Noida, Uttar Pradesh, India
-
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                    <div class="contact-item">
-
-                        <div class="contact-icon">
-                            <i class="fas fa-clock"></i>
-                        </div>
-
-                        <div>
-
-                            <h5>Working Hours</h5>
-
-                            <p>
-
-                                Monday - Saturday<br>
-
-                                9:00 AM - 7:00 PM
-
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
             </div>
 
-            <!-- Right Side -->
-
-            <div class="col-lg-7">
-
-                <div class="contact-form-box">
-
-                    <h3>
-
-                        Book a Free Legal Consultation
-
-                    </h3>
-
-                    <div>
-
-                        <div class="row">
-
-                            <div class="col-md-6 mb-4">
-
-                                <input type="text"
-                                    class="form-control"
-                                    placeholder="Full Name">
-
-                            </div>
-
-                            <div class="col-md-6 mb-4">
-
-                                <input type="tel"
-                                    class="form-control"
-                                    placeholder="Mobile Number">
-
-                            </div>
-
-                            <div class="col-md-6 mb-4">
-
-                                <input type="email"
-                                    class="form-control"
-                                    placeholder="Email Address">
-
-                            </div>
-
-                            <div class="col-md-6 mb-4">
-
-                                <input type="text"
-                                    class="form-control"
-                                    placeholder="City">
-
-                            </div>
-
-                            <div class="col-md-12 mb-4">
-
-                                <select class="form-select">
-
-                                    <option>
-
-                                        Select Legal Service
-
-                                    </option>
-
-                                    <option>
-
-                                        Criminal Law
-
-                                    </option>
-
-                                    <option>
-
-                                        Divorce & Family Law
-
-                                    </option>
-
-                                    <option>
-
-                                        Property Law
-
-                                    </option>
-
-                                    <option>
-
-                                        Corporate Law
-
-                                    </option>
-
-                                    <option>
-
-                                        Consumer Law
-
-                                    </option>
-
-                                    <option>
-
-                                        Cyber Law
-
-                                    </option>
-
-                                    <option>
-
-                                        Arbitration
-
-                                    </option>
-
-                                    <option>
-
-                                        Other Legal Matter
-
-                                    </option>
-
-                                </select>
-
-                            </div>
-
-                            <div class="col-md-12 mb-4">
-
-                                <textarea
-                                    rows="5"
-                                    class="form-control"
-                                    placeholder="Describe Your Legal Issue"></textarea>
-
-                            </div>
-
-                            <div class="col-md-12">
-
-                                <button class="btn btn-warning btn-lg w-100">
-
-                                    Submit Your Request
-
-                                </button>
-
-                            </div>
-
-                        </div>
-
-                    </div>
-
+            <div class="ax24-contact-area-grid">
+                <div class="ax24-contact-area-card">
+                    <h3>Criminal Law</h3>
+                    <p>Questions involving criminal allegations, complaints, bail, investigations and related legal procedures.</p>
                 </div>
-
+                <div class="ax24-contact-area-card">
+                    <h3>Civil Law</h3>
+                    <p>Concerns involving disputes, recovery matters, civil claims, injunctions and other civil proceedings.</p>
+                </div>
+                <div class="ax24-contact-area-card">
+                    <h3>Family Law</h3>
+                    <p>Enquiries relating to matrimonial disputes, divorce, maintenance, child custody and family matters.</p>
+                </div>
+                <div class="ax24-contact-area-card">
+                    <h3>Property Law</h3>
+                    <p>Questions about property transactions, ownership, possession, documentation and property disputes.</p>
+                </div>
+                <div class="ax24-contact-area-card">
+                    <h3>Corporate Law</h3>
+                    <p>Business-related legal concerns, commercial agreements, compliance and corporate documentation.</p>
+                </div>
+                <div class="ax24-contact-area-card">
+                    <h3>Cyber and IT Law</h3>
+                    <p>Enquiries about online fraud, cyber complaints, digital issues and technology-related legal concerns.</p>
+                </div>
             </div>
-
         </div>
+    </section>
 
-    </div>
-
-</section>
-
-<!-- ===================================
-     CONTACT AREA END
-=================================== -->
-    <!-- ===================================
-     WHY CONTACT US START
-=================================== -->
-
-<section class="why-contact-section py-5">
-
-    <div class="container">
-
-        <div class="row justify-content-center mb-5">
-
-            <div class="col-lg-10 text-center">
-
-                <span class="section-tag">
-
-                    Why Choose _#SName#_
-
-                </span>
-
-                <h2 class="section-title">
-
-                    Why Contact _#SName#_ for Your Legal Needs?
-
-                </h2>
-
-                <p class="section-description">
-
-                    We understand that every legal matter is important. Our objective is to make legal assistance simple, transparent, and accessible by helping clients connect with experienced legal professionals across India.
-
+    <!-- HOW IT WORKS -->
+    <section class="ax24-contact-process">
+        <div class="ax24-contact-container">
+            <div class="ax24-contact-heading">
+                <span class="ax24-contact-eyebrow">A Simple Process</span>
+                <h2>What Happens After You Contact Us?</h2>
+                <p>
+                    We want the process of reaching out to be straightforward.
+                    Here is what you can expect after submitting your enquiry.
                 </p>
-
             </div>
 
+            <div class="ax24-contact-steps">
+                <div class="ax24-contact-step">
+                    <span>01</span>
+                    <h3>Share Your Enquiry</h3>
+                    <p>
+                        Complete the contact form with your name, contact details
+                        and a brief explanation of the matter you want to discuss.
+                    </p>
+                </div>
+                <div class="ax24-contact-step">
+                    <span>02</span>
+                    <h3>Our Team Reviews It</h3>
+                    <p>
+                        Your enquiry is recorded and made available to our team
+                        for review. We use the selected category to understand
+                        the general nature of your request.
+                    </p>
+                </div>
+                <div class="ax24-contact-step">
+                    <span>03</span>
+                    <h3>We Get Back To You</h3>
+                    <p>
+                        We use the email address or phone number you provide
+                        to respond to your enquiry and explain any appropriate
+                        next steps.
+                    </p>
+                </div>
+            </div>
         </div>
-
-        <div class="row g-4">
-
-            <!-- Card 1 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="why-contact-card">
-
-                    <div class="why-contact-icon">
-
-                        <i class="fas fa-user-shield"></i>
-
-                    </div>
-
-                    <h4>
-
-                        Experienced Legal Professionals
-
-                    </h4>
-
-                    <p>
-
-                        Connect with _#Lawyers#_ experienced in criminal, civil, corporate, property, family, taxation, cyber, consumer, labour, and constitutional law matters.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Card 2 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="why-contact-card">
-
-                    <div class="why-contact-icon">
-
-                        <i class="fas fa-lock"></i>
-
-                    </div>
-
-                    <h4>
-
-                        Confidential Consultation
-
-                    </h4>
-
-                    <p>
-
-                        Your legal discussions remain confidential, allowing you to seek legal guidance with confidence and peace of mind.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Card 3 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="why-contact-card">
-
-                    <div class="why-contact-icon">
-
-                        <i class="fas fa-map-marked-alt"></i>
-
-                    </div>
-
-                    <h4>
-
-                        PAN India Legal Assistance
-
-                    </h4>
-
-                    <p>
-
-                        Access legal professionals across major cities, districts, High Courts, District Courts, Tribunals, and Consumer Commissions.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Card 4 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="why-contact-card">
-
-                    <div class="why-contact-icon">
-
-                        <i class="fas fa-bolt"></i>
-
-                    </div>
-
-                    <h4>
-
-                        Quick Response
-
-                    </h4>
-
-                    <p>
-
-                        We strive to respond promptly and help you connect with an appropriate legal professional as quickly as possible.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Card 5 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="why-contact-card">
-
-                    <div class="why-contact-icon">
-
-                        <i class="fas fa-comments"></i>
-
-                    </div>
-
-                    <h4>
-
-                        Multiple Consultation Options
-
-                    </h4>
-
-                    <p>
-
-                        Contact us through phone, WhatsApp, email, or the online consultation form—choose the method that's most convenient for you.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-            <!-- Card 6 -->
-
-            <div class="col-lg-4 col-md-6">
-
-                <div class="why-contact-card">
-
-                    <div class="why-contact-icon">
-
-                        <i class="fas fa-handshake"></i>
-
-                    </div>
-
-                    <h4>
-
-                        Client-Focused Approach
-
-                    </h4>
-
-                    <p>
-
-                        We prioritize clear communication, professional guidance, and personalized legal support throughout your legal journey.
-
-                    </p>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ===================================
-     WHY CONTACT US END
-=================================== -->
-    <!-- ===================================
-     OFFICE LOCATION START
-=================================== -->
-
-<section class="office-location-section py-5">
-
-    <div class="container">
-
-        <div class="row justify-content-center mb-5">
-
-            <div class="col-lg-10 text-center">
-
-                <span class="section-tag">
-
-                    Visit Our Office
-
-                </span>
-
-                <h2 class="section-title">
-
-                    Office Location & Contact Details
-
-                </h2>
-
-                <p class="section-description">
-
-                    Whether you prefer an in-person meeting or an online consultation, _#SName#_ is here to assist you. Visit our office during business hours or contact us using your preferred communication channel.
-
+    </section>
+
+    <!-- FAQ -->
+    <section class="ax24-contact-faq">
+        <div class="ax24-contact-container">
+            <div class="ax24-contact-heading">
+                <span class="ax24-contact-eyebrow">Frequently Asked Questions</span>
+                <h2>Before You Send Your Enquiry</h2>
+                <p>
+                    Here are answers to some common questions visitors may have
+                    before contacting AdvocateX24.
                 </p>
-
             </div>
 
+            <div class="ax24-contact-faq-list">
+                <div class="ax24-contact-faq-item">
+                    <h3>1. How can I contact AdvocateX24?</h3>
+                    <p>
+                        You can submit your details through the enquiry form on
+                        this page or use the official email and telephone details
+                        displayed here. Please make sure your contact information
+                        is correct so that we can respond.
+                    </p>
+                </div>
+                <div class="ax24-contact-faq-item">
+                    <h3>2. What information should I include in my enquiry?</h3>
+                    <p>
+                        Start with a brief explanation of your concern, the type
+                        of legal matter involved and the kind of information or
+                        assistance you are seeking. Avoid including passwords,
+                        bank details or unnecessary sensitive personal information.
+                    </p>
+                </div>
+                <div class="ax24-contact-faq-item">
+                    <h3>3. Can I contact you about any type of legal matter?</h3>
+                    <p>
+                        You can submit general enquiries across the legal
+                        categories listed in the form. If your matter falls
+                        outside those categories, select Other Legal Enquiry
+                        and explain your concern.
+                    </p>
+                </div>
+                <div class="ax24-contact-faq-item">
+                    <h3>4. Does submitting this form mean I have hired a lawyer?</h3>
+                    <p>
+                        No. Submitting an enquiry is only an initial communication.
+                        It does not automatically create an advocate-client
+                        relationship or mean that a lawyer has agreed to represent you.
+                    </p>
+                </div>
+                <div class="ax24-contact-faq-item">
+                    <h3>5. Can I use this form for an urgent legal matter?</h3>
+                    <p>
+                        The online form is intended for general enquiries and
+                        should not be treated as an emergency service. If you
+                        face an immediate threat or urgent situation, contact
+                        the appropriate emergency services or authorities directly.
+                    </p>
+                </div>
+                <div class="ax24-contact-faq-item">
+                    <h3>6. Will my enquiry be saved?</h3>
+                    <p>
+                        Enquiries submitted successfully through this form are
+                        recorded in the website's contact enquiry database and
+                        an email notification is sent to the configured recipient.
+                    </p>
+                </div>
+            </div>
+
+            <div class="ax24-contact-disclaimer">
+                <strong>Important Legal Notice:</strong> The information on this
+                website is intended for general informational purposes. Sending
+                an enquiry does not constitute legal advice, establish an
+                advocate-client relationship or guarantee acceptance of a matter.
+                Please obtain advice from a qualified legal professional who
+                can consider the facts and documents relevant to your situation.
+            </div>
         </div>
+    </section>
 
-        <div class="row g-5 align-items-center">
-
-            <!-- Office Details -->
-
-            <div class="col-lg-4">
-
-                <div class="office-info-card">
-
-                    <div class="office-item">
-
-                        <i class="fas fa-map-marker-alt"></i>
-
-                        <div>
-
-                            <h5>Office Address</h5>
-
-                            <p>
-
-                                _#SName#_<br>
-
-                                Noida, Uttar Pradesh, India
-
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                    <div class="office-item">
-
-                        <i class="fas fa-phone-alt"></i>
-
-                        <div>
-
-                            <h5>Phone Number</h5>
-
-                            <a href="tel:+919555580458">
-
-                                +91 95555 80458
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                    <div class="office-item">
-
-                        <i class="fas fa-envelope"></i>
-
-                        <div>
-
-                            <h5>Email</h5>
-
-                            <a href="mailto:info@_#SName#_.com">
-
-                                info@_#SName#_.com
-
-                            </a>
-
-                        </div>
-
-                    </div>
-
-                    <div class="office-item">
-
-                        <i class="fas fa-clock"></i>
-
-                        <div>
-
-                            <h5>Working Hours</h5>
-
-                            <p>
-
-                                Monday – Saturday<br>
-
-                                9:00 AM – 7:00 PM
-
-                            </p>
-
-                        </div>
-
-                    </div>
-
-                    <div class="office-buttons mt-4">
-
-                        <a href="tel:+919555580458"
-                            class="btn btn-warning w-100 mb-3">
-
-                            <i class="fas fa-phone me-2"></i>
-
-                            Call Now
-
-                        </a>
-
-                        <a href="https://wa.me/919555580458"
-                            target="_blank"
-                            class="btn btn-success w-100">
-
-                            <i class="fab fa-whatsapp me-2"></i>
-
-                            WhatsApp Us
-
-                        </a>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- Google Map -->
-
-            <div class="col-lg-8">
-
-                <div class="map-card">
-
-                    <iframe
-                        src="https://www.google.com/maps/embed?pb=YOUR_GOOGLE_MAP_EMBED_LINK"
-                        width="100%"
-                        height="500"
-                        style="border:0;"
-                        allowfullscreen=""
-                        loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade">
-                    </iframe>
-
-                </div>
-
-            </div>
-
+    <!-- FINAL CTA -->
+    <section class="ax24-contact-cta">
+        <div class="ax24-contact-container">
+            <h2>Not Sure Where To Start? Start With A Conversation.</h2>
+            <p>
+                You do not need to know every legal term to explain your concern.
+                Share what is happening, ask your question and take an informed
+                first step towards understanding your options.
+            </p>
+            <a href="#contact-form">Send Your Enquiry</a>
         </div>
+    </section>
 
-    </div>
-
-</section>
-
-<!-- ===================================
-     OFFICE LOCATION END
-=================================== -->
-    <!-- ===================================
-     CONTACT FAQ START
-=================================== -->
-
-<section class="contact-faq-section py-5">
-
-    <div class="container">
-
-        <div class="row justify-content-center mb-5">
-
-            <div class="col-lg-10 text-center">
-
-                <span class="section-tag">
-
-                    Frequently Asked Questions
-
-                </span>
-
-                <h2 class="section-title">
-
-                    Answers to Common Questions
-
-                </h2>
-
-                <p class="section-description">
-
-                    Below are some of the most frequently asked questions about _#SName#_ and our legal consultation services. If you need additional assistance, feel free to contact our team.
-
-                </p>
-
-            </div>
-
-        </div>
-
-        <div class="accordion" id="contactFAQ">
-
-            <!-- FAQ 1 -->
-
-            <div class="accordion-item">
-
-                <h2 class="accordion-header">
-
-                    <button class="accordion-button"
-
-                        type="button"
-
-                        data-bs-toggle="collapse"
-
-                        data-bs-target="#faq1">
-
-                        How can I book a legal consultation?
-
-                    </button>
-
-                </h2>
-
-                <div id="faq1"
-
-                   class="accordion-collapse collapse"
-
-                    data-bs-parent="#contactFAQ">
-
-                    <div class="accordion-body">
-
-                        You can book a consultation by calling us, sending a WhatsApp message, filling out the contact form, or emailing us. Our team will review your request and connect you with an appropriate legal professional.
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- FAQ 2 -->
-
-            <div class="accordion-item">
-
-                <h2 class="accordion-header">
-
-                    <button class="accordion-button collapsed"
-
-                        type="button"
-
-                        data-bs-toggle="collapse"
-
-                        data-bs-target="#faq2">
-
-                        Do you provide online legal consultation?
-
-                    </button>
-
-                </h2>
-
-                <div id="faq2"
-
-                    class="accordion-collapse collapse"
-
-                    data-bs-parent="#contactFAQ">
-
-                    <div class="accordion-body">
-
-                        Yes. Depending on your legal requirements, consultations may be arranged through phone calls, video meetings, email, or other online communication methods.
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- FAQ 3 -->
-
-            <div class="accordion-item">
-
-                <h2 class="accordion-header">
-
-                    <button class="accordion-button collapsed"
-
-                        type="button"
-
-                        data-bs-toggle="collapse"
-
-                        data-bs-target="#faq3">
-
-                        Which legal services does _#SName#_ cover?
-
-                    </button>
-
-                </h2>
-
-                <div id="faq3"
-
-                    class="accordion-collapse collapse"
-
-                    data-bs-parent="#contactFAQ">
-
-                    <div class="accordion-body">
-
-                        _#SName#_ helps clients connect with legal professionals across multiple practice areas, including criminal law, civil law, family law, corporate law, property law, cyber law, consumer law, arbitration, taxation, labour law, and constitutional matters.
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- FAQ 4 -->
-
-            <div class="accordion-item">
-
-                <h2 class="accordion-header">
-
-                    <button class="accordion-button collapsed"
-
-                        type="button"
-
-                        data-bs-toggle="collapse"
-
-                        data-bs-target="#faq4">
-
-                        Is my information kept confidential?
-
-                    </button>
-
-                </h2>
-
-                <div id="faq4"
-
-                    class="accordion-collapse collapse"
-
-                    data-bs-parent="#contactFAQ">
-
-                    <div class="accordion-body">
-
-                        Yes. Information shared during your inquiry or consultation is handled with professionalism and appropriate confidentiality.
-
-                    </div>
-
-                </div>
-
-            </div>
-
-            <!-- FAQ 5 -->
-
-            <div class="accordion-item">
-
-                <h2 class="accordion-header">
-
-                    <button class="accordion-button collapsed"
-
-                        type="button"
-
-                        data-bs-toggle="collapse"
-
-                        data-bs-target="#faq5">
-
-                        Do you provide legal assistance across India?
-
-                    </button>
-
-                </h2>
-
-                <div id="faq5"
-
-                    class="accordion-collapse collapse"
-
-                    data-bs-parent="#contactFAQ">
-
-                    <div class="accordion-body">
-
-                        Yes. _#SName#_ assists clients in connecting with experienced legal professionals across major cities and multiple judicial forums throughout India.
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-<!-- ===================================
-     CONTACT FAQ END
-=================================== -->
+</div>
 
 </asp:Content>

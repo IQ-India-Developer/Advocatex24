@@ -139,5 +139,14 @@ namespace Advocate24
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
         protected global::System.Web.UI.WebControls.Literal _LiteralLocationAll;
+
+        /// <summary>
+        /// rptLinkedSites control.
+        /// </summary>
+        /// <remarks>
+        /// Auto-generated field.
+        /// To modify move field declaration from designer file to code-behind file.
+        /// </remarks>
+        protected global::System.Web.UI.WebControls.Repeater rptLinkedSites;
     }
 }

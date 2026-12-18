@@ -19,3 +19,42 @@
     return false;
 }
 
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const menuGroups = document.querySelectorAll(
+        ".navbar-nav .group"
+    );
+
+    menuGroups.forEach(function (group) {
+
+        const menuButton = group.querySelector(".menu-parent-link");
+
+        if (!menuButton) return;
+
+        menuButton.addEventListener("click", function (e) {
+
+            if (window.innerWidth <= 991) {
+
+                // Only toggle buttons, not links that navigate.
+                if (menuButton.tagName === "BUTTON") {
+                    e.preventDefault();
+                } else {
+                    return;
+                }
+
+                menuGroups.forEach(function (otherGroup) {
+                    if (otherGroup !== group) {
+                        otherGroup.classList.remove("menu-open");
+                    }
+                });
+
+                group.classList.toggle("menu-open");
+            }
+
+        });
+
+    });
+
+});
+

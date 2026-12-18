@@ -5,7 +5,7 @@
         <section class="hero-criminal">
     <div class="container">
         <div class="row justify-content-center">
-            <div class="col-lg-10 text-center text-white">
+            <div class="col-lg-12 text-center text-white">
 
                 <span class="hero-badge">
                     Trusted Criminal Defence _#Lawyers#_
@@ -42,7 +42,7 @@
     <div class="container">
 
         <div class="row justify-content-center mb-5">
-            <div class="col-lg-10 text-center">
+            <div class="col-lg-12 text-center">
                 <span class="section-tag">Professional Criminal Legal Services</span>
 
                 <h2>
@@ -159,7 +159,7 @@
     <div class="container">
 
         <div class="row justify-content-center mb-5">
-            <div class="col-lg-10 text-center">
+            <div class="col-lg-12 text-center">
 
                 <span class="section-tag">
                     Criminal Case Categories
@@ -339,7 +339,7 @@
     <div class="container">
 
         <div class="row justify-content-center mb-5">
-            <div class="col-lg-10 text-center">
+            <div class="col-lg-12 text-center">
 
                 <span class="section-tag">
                     Criminal Justice Process
@@ -494,7 +494,7 @@ It is an idea to get legal advice as soon as possible. This can help prevent mis
     <div class="container">
 
         <div class="row justify-content-center mb-5">
-            <div class="col-lg-10 text-center">
+            <div class="col-lg-12 text-center">
 
                 <span class="section-tag">
                     Legal Rights & Constitutional Protection
@@ -616,7 +616,7 @@ In _#City#_ _#Area#_ it's essential to understand these rights to navigate the s
     <div class="container">
 
         <div class="row justify-content-center mb-5">
-            <div class="col-lg-10 text-center">
+            <div class="col-lg-12 text-center">
 
                 <span class="section-tag">
                     Why Choose Us
@@ -762,7 +762,7 @@ Getting help, from a Criminal _#Lawyer#_ is really valuable because they can gui
     <div class="container">
 
         <div class="row justify-content-center mb-5">
-            <div class="col-lg-10 text-center">
+            <div class="col-lg-12 text-center">
 
                 <span class="section-tag">
                     Frequently Asked Questions
@@ -974,7 +974,7 @@ Getting help, from a Criminal _#Lawyer#_ is really valuable because they can gui
     <div class="container">
 
         <div class="row justify-content-center mb-5">
-            <div class="col-lg-10 text-center">
+            <div class="col-lg-12 text-center">
 
                 <span class="section-tag">
                     Contact Us Today
